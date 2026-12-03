@@ -9,7 +9,7 @@ English mathematical proofs for **474 problems**. Each entry links the frozen pr
 
 These are editorial, AI-assisted expositions. Machine verification applies to the linked Lean references. Longer arguments sometimes invoke named intermediate results; the formal source gives their detailed proofs. Source citations identify the mathematical material consulted.
 
-The statement release is [bench-proved-472-v1](../Bench). The [reference receipts](../reproduction/paper-1202/references/summary.json) cover the 472 original references and the two later completions. All [474 Lean reference files](../solutions/) use the same filenames as their frozen statements. The [Tate–Sen entry](proofs/NT-0116.md) also links the source package for its 309 additional Lean modules.
+The statement release is [bench-proved-472-v1](../Bench). The [reference receipts](https://github.com/MechMath/LeanNTBench/blob/paper-v1.0/reproduction/paper-1202/references/summary.json) cover the 472 original references and the two later completions. All [474 Lean reference files](../solutions/) use the same filenames as their frozen statements. The [Tate–Sen entry](proofs/NT-0116.md) also links the source package for its 309 additional Lean modules.
 
 | Source collection | Problems | Lean declarations |
 |---|---:|---:|---:|

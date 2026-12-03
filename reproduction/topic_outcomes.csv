@@ -1,0 +1,21 @@
+topic_id,family,topic,total,Sol_solved,Sol_no_verified_solution,Luna_solved,Luna_no_verified_solution,Kimi_solved,Kimi_no_verified_solution,DeepSeek_solved,DeepSeek_no_verified_solution,all_four,one_to_three,none
+1,Classical arithmetic,"Divisibility, congruences and residues",46,46,0,46,0,46,0,46,0,46,0,0
+2,Classical arithmetic,Arithmetic functions and finite sums,13,13,0,12,1,13,0,13,0,12,1,0
+3,Classical arithmetic,Quadratic forms and Diophantine equations,34,33,1,18,16,31,3,27,7,18,15,1
+4,Classical arithmetic,Diophantine approximation and transcendence,7,7,0,4,3,5,2,5,2,4,3,0
+5,Analytic number theory,Prime distribution and summatory estimates,27,27,0,9,18,17,10,13,14,9,18,0
+6,Analytic number theory,"Dirichlet series, zeta and L-functions",23,22,1,18,5,21,2,21,2,18,4,1
+7,Analytic number theory,Characters and exponential sums,16,15,1,10,6,14,2,14,2,10,5,1
+8,Analytic number theory,Partitions and theta functions,7,7,0,3,4,4,3,3,4,3,4,0
+9,Algebraic foundations,Commutative algebra,36,36,0,32,4,36,0,35,1,32,4,0
+10,Algebraic foundations,"Groups, Galois theory and group cohomology",40,38,2,21,19,30,10,25,15,20,18,2
+11,Algebraic number theory,"Number fields, ideals and arithmetic algebras",40,35,5,12,28,23,17,19,21,11,24,5
+12,Algebraic number theory,Local fields and valuations,12,12,0,9,3,10,2,9,3,9,3,0
+13,Algebraic number theory,Class field theory and reciprocity,43,30,13,11,32,17,26,12,31,11,19,13
+14,Arithmetic geometry,"Elliptic curves, isogenies and pairings",17,11,6,7,10,8,9,8,9,7,4,6
+15,Arithmetic geometry,Elliptic curves over finite and local fields,16,11,5,2,14,6,10,4,12,2,9,5
+16,Arithmetic geometry,"Rational points, heights and descent",27,23,4,4,23,11,16,7,20,4,19,4
+17,Arithmetic geometry,Period rings and their construction,13,12,1,7,6,10,3,7,6,6,6,1
+18,Arithmetic geometry,Galois representations and p-adic Hodge theory,39,30,9,21,18,25,14,25,14,21,9,9
+19,Arithmetic geometry,Iwasawa theory and Selmer groups,9,7,2,3,6,5,4,3,6,2,5,2
+20,Arithmetic geometry,Euler systems and Kolyvagin classes,9,9,0,9,0,9,0,9,0,9,0,0

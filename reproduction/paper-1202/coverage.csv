@@ -1,0 +1,30 @@
+dimension,group,problems,Sol,Luna,Kimi,DeepSeek,all_four,one_to_three,none
+overall,all,474,438,260,349,310,256,182,36
+family,Classical arithmetic,100,100,80,96,91,80,20,0
+topic,Arithmetic functions and finite sums,13,13,12,13,13,12,1,0
+difficulty,easy,122,119,93,108,100,90,29,3
+topic,"Divisibility, congruences and residues",46,46,46,46,46,46,0,0
+difficulty,medium,197,192,118,157,146,117,75,5
+family,Analytic number theory,73,72,40,56,51,40,32,1
+topic,"Dirichlet series, zeta and L-functions",23,23,18,21,21,18,5,0
+topic,Prime distribution and summatory estimates,27,27,9,17,13,9,18,0
+topic,Partitions and theta functions,7,7,3,4,3,3,4,0
+topic,Characters and exponential sums,16,15,10,14,14,10,5,1
+topic,Quadratic forms and Diophantine equations,34,34,18,32,27,18,16,0
+difficulty,hard,155,127,49,84,64,49,78,28
+family,Algebraic foundations,76,74,53,66,60,52,22,2
+topic,Commutative algebra,36,36,32,36,35,32,4,0
+family,Arithmetic geometry,130,107,54,74,65,52,55,23
+topic,Galois representations and p-adic Hodge theory,39,33,21,26,26,21,12,6
+topic,Period rings and their construction,13,13,8,10,8,7,6,0
+family,Algebraic number theory,95,85,33,57,43,32,53,10
+topic,"Number fields, ideals and arithmetic algebras",40,40,13,28,21,12,28,0
+topic,Local fields and valuations,12,12,9,10,9,9,3,0
+topic,"Rational points, heights and descent",27,23,4,10,7,4,19,4
+topic,"Elliptic curves, isogenies and pairings",17,11,7,8,8,7,4,6
+topic,Elliptic curves over finite and local fields,16,11,2,6,4,2,9,5
+topic,"Groups, Galois theory and group cohomology",40,38,21,30,25,20,18,2
+topic,Iwasawa theory and Selmer groups,9,7,3,5,3,2,5,2
+topic,Class field theory and reciprocity,43,33,11,19,13,11,22,10
+topic,Euler systems and Kolyvagin classes,9,9,9,9,9,9,0,0
+topic,Diophantine approximation and transcendence,7,7,4,5,5,4,3,0

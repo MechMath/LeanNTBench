@@ -1,0 +1,10 @@
+.lake/
+build/
+*.olean
+*.ilean
+*.hash
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+.workspace/

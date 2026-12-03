@@ -1,0 +1,38 @@
+{
+  "id": "NT-0078",
+  "pr": 525,
+  "statement_head": "37dfd5c3564b7a63de794719f9e3cdc8ef5de401",
+  "proof_commit": "5d32396",
+  "solution": "solutions/AtiyahMacdonald_Ch4_Ex5.lean",
+  "solution_sha256": "e14c42bdcc29761cb0475740c54aee32772382f0e10f1b4162aecd54f871810a",
+  "model": "gpt-6-sol",
+  "lean_version": "4.29.1",
+  "targets": [
+    "AtiyahMacdonald_Ch4_Ex5.AM_4_ex5.statement_a",
+    "AtiyahMacdonald_Ch4_Ex5.AM_4_ex5.statement_b",
+    "AtiyahMacdonald_Ch4_Ex5.AM_4_ex5.statement_c"
+  ],
+  "validation": {
+    "lean_compile": "passed",
+    "current_pr_original_target_typecheck": "passed",
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "current_attempt_tokens": null,
+  "token_note": "Per-problem token usage is not exposed by active collaboration tools; previous recorded attempt retained below.",
+  "previous_progress_row": {
+    "id": "NT-0078",
+    "source": "Staging/easy/AtiyahMacdonald_Ch4_Ex5.lean",
+    "solution": "solutions/AtiyahMacdonald_Ch4_Ex5.lean",
+    "status": "blocked",
+    "model": "gpt-6-luna",
+    "model_tokens": "268370",
+    "input_tokens": "265316",
+    "cached_input_tokens": "252382",
+    "output_tokens": "3054",
+    "token_note": "Codex local log; best-effort usage, cached input included"
+  }
+}

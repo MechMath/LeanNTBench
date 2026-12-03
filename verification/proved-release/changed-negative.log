@@ -1,0 +1,12 @@
+WARNING: Your kernel does not support swap limit capabilities or the cgroup is not mounted. Memory limited without swap.
+/submission/Candidate.lean:81:57: error: Type mismatch
+  True.intro
+has type
+  True
+but is expected to have type
+  let q := IsLocalization.Away.invSelf 3 * (algebraMap (W R) (WRQ R)) ((WittVector.teichmuller 3) (r ^ 3));
+  q ∈ U_NA R hperf 1 (Ideal.span {r}) ∧
+    q * q ∉ U_NA R hperf 1 (Ideal.span {r}) ∧
+      ¬∀ x ∈ U_NA R hperf 1 (Ideal.span {r}),
+          ∀ y ∈ U_NA R hperf 1 (Ideal.span {r}), x * y ∈ U_NA R hperf 1 (Ideal.span {r})
+/submission/Candidate.lean:88:0: error: disallowed axiom in BrinonConrad_Exer_4_5_3.PAdicHodge.Section04.exer_4_5_3_2_disproof: sorryAx

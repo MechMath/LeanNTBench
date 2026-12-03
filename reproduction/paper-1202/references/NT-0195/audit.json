@@ -1,0 +1,36 @@
+{
+  "id": "NT-0195",
+  "file": "solutions/GTM106_Ch3_Prop_8_1.lean",
+  "targets": [
+    "prop_8_1",
+    "prop_8_1d",
+    "prop_8_1e"
+  ],
+  "statement_sha256": "cef28f02cbb7e77a6724b8f7fcdbf53096bf94187a95aa3c1ee87385bfb02d9b",
+  "sha256": "82ee1f7bcee90ada054961aabc13e303b1f4594560757fde139fe813ccfd9bdf",
+  "thread_stack_kb": 65536,
+  "status": "passed",
+  "expected": [
+    "GTM106_Ch3_Prop_8_1.prop_8_1",
+    "GTM106_Ch3_Prop_8_1.prop_8_1d",
+    "GTM106_Ch3_Prop_8_1.prop_8_1e"
+  ],
+  "checked": {
+    "prop_8_1": [
+      "GTM106_Ch3_Prop_8_1.prop_8_1"
+    ],
+    "prop_8_1d": [
+      "GTM106_Ch3_Prop_8_1.prop_8_1d"
+    ],
+    "prop_8_1e": [
+      "GTM106_Ch3_Prop_8_1.prop_8_1e"
+    ]
+  },
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "differences": {},
+  "namespace_mapping": {}
+}

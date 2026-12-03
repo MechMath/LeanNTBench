@@ -1,0 +1,34 @@
+{
+  "id": "NT-0116",
+  "file": "solutions/BrinonConrad_Thm_2_2_7.lean",
+  "targets": [
+    "thm_2_2_7",
+    "thm_2_2_7'"
+  ],
+  "statement_sha256": "1ca247d85c75b10ba646d52a2eeb1012c92d7d3b05618c03e2f572bc58dcf93c",
+  "sha256": "ac986b9e368390d051ae93421a138d5a44e67616f201148c486e79e52ff19b25",
+  "thread_stack_kb": 131072,
+  "status": "passed",
+  "expected": [
+    "BrinonConrad_Thm_2_2_7.PAdicHodge.Section02.thm_2_2_7",
+    "BrinonConrad_Thm_2_2_7.PAdicHodge.Section02.thm_2_2_7'"
+  ],
+  "checked": {
+    "thm_2_2_7": [
+      "BrinonConrad_Thm_2_2_7.PAdicHodge.Section02.thm_2_2_7"
+    ],
+    "thm_2_2_7'": [
+      "BrinonConrad_Thm_2_2_7.PAdicHodge.Section02.thm_2_2_7'"
+    ]
+  },
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "differences": {},
+  "namespace_mapping": {
+    "BrinonConrad_Thm_2_2_7.PAdicHodge.Section02.thm_2_2_7'": "PAdicHodge.Section02.thm_2_2_7'",
+    "BrinonConrad_Thm_2_2_7.PAdicHodge.Section02.thm_2_2_7": "PAdicHodge.Section02.thm_2_2_7"
+  }
+}

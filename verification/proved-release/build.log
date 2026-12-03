@@ -1,0 +1,1836 @@
+release: 474 problems, 707 targets; hashes match
+exported 915 files to .workspace/restore/image/source.tar
+release: 474 problems, 707 targets; hashes match
+WARNING: Your kernel does not support swap limit capabilities or the cgroup is not mounted. Memory limited without swap.
+9ed505eb7bf062509c73b3920661e904f5b74c87cb4b46967c91d456c9379665
+ntbench-proved-028370b66137
+⚠ [8261/8322] Replayed Common.PAdicHodge.ValuedThetaSurjectivity
+warning: Common/PAdicHodge/ValuedThetaSurjectivity.lean:16:8: automatically included section variable(s) unused in theorem `_private.Common.PAdicHodge.ValuedThetaSurjectivity.0.LeanNTBench.PAdicHodge.ValuedFontaine.integer_pth_root`:
+  [CompleteSpace C]
+  [Fact (Valued.v ↑p ≠ 0)]
+  [Fact (Valued.v ↑p < 1)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace C] [Fact (Valued.v ↑p ≠ 0)] [Fact (Valued.v ↑p < 1)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [8265/8322] Replayed Common.PAdicHodge.WittConstantsAction
+warning: Common/PAdicHodge/WittConstantsAction.lean:19:0: automatically included section variable(s) unused in theorem `LeanNTBench.PAdicHodge.ValuedFontaine.valuedAutomorphism_constantsModP`:
+  [CompleteSpace C]
+  [Fact (Valued.v ↑p ≠ 0)]
+  [Fact (Valued.v ↑p < 1)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompleteSpace C] [Fact (Valued.v ↑p ≠ 0)] [Fact (Valued.v ↑p < 1)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [8268/8667] Replayed Common.PAdicHodge.SubalgebraFractionField
+warning: Common/PAdicHodge/SubalgebraFractionField.lean:41:0: automatically included section variable(s) unused in theorem `LeanNTBench.PAdicHodge.subalgebraFraction_isFractionRing`:
+  [IsDomain R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsDomain R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [8274/8667] Replayed Common.PAdicHodge.ConnectedEtaleField
+warning: Common/PAdicHodge/ConnectedEtaleField.lean:38:6: Try `simp at h'` instead of `simpa using h'`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Common/PAdicHodge/ConnectedEtaleField.lean:40:6: Try `simp at h'` instead of `simpa using h'`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [8337/8829] Replayed Common.LocalClassField.GeneralTateBoundary
+warning: Common/LocalClassField/GeneralTateBoundary.lean:34:6: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Common/LocalClassField/GeneralTateBoundary.lean:32:17: This simp argument is unused:
+  ModuleCat.comp_apply
+
+Hint: Omit it from the simp argument list.
+  simp only [̵M̵o̵d̵u̵l̵e̵C̵a̵t̵.̵c̵o̵m̵p̵_̵a̵p̵p̵l̵y̵,̵ ̵M̵o̵d̵u̵l̵e̵C̵a̵t̵.̵o̵f̵H̵o̵m̵_̵a̵p̵p̵l̵y̵,̵[̲M̲o̲d̲u̲l̲e̲C̲a̲t̲.̲o̲f̲H̲o̲m̲_̲a̲p̲p̲l̲y̲,̲ LinearMap.sub_apply, LinearMap.id_apply, map_sub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Common/LocalClassField/GeneralTateBoundary.lean:32:39: This simp argument is unused:
+  ModuleCat.ofHom_apply
+
+Hint: Omit it from the simp argument list.
+  simp only [ModuleCat.comp_apply, M̵o̵d̵u̵l̵e̵C̵a̵t̵.̵o̵f̵H̵o̵m̵_̵a̵p̵p̵l̵y̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵LinearMap.sub_apply, LinearMap.id_apply, map_sub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Common/LocalClassField/GeneralTateBoundary.lean:33:8: This simp argument is unused:
+  LinearMap.sub_apply
+
+Hint: Omit it from the simp argument list.
+  simp only [ModuleCat.comp_apply, ModuleCat.ofHom_apply, L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵s̵u̵b̵_̵a̵p̵p̵l̵y̵,̵ ̵LinearMap.id_apply, map_sub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Common/LocalClassField/GeneralTateBoundary.lean:33:29: This simp argument is unused:
+  LinearMap.id_apply
+
+Hint: Omit it from the simp argument list.
+  simp only [ModuleCat.comp_apply, ModuleCat.ofHom_apply, LinearMap.sub_apply, L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵i̵d̵_̵a̵p̵p̵l̵y̵,̵ ̵map_sub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Common/LocalClassField/GeneralTateBoundary.lean:33:49: This simp argument is unused:
+  map_sub
+
+Hint: Omit it from the simp argument list.
+  simp only [ModuleCat.comp_apply, ModuleCat.ofHom_apply, LinearMap.sub_apply,
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲L̵i̵n̵e̵a̵r̵M̵a̵p̵.̵i̵d̵_̵a̵p̵p̵l̵y̵,̵ ̵m̵a̵p̵_̵s̵u̵b̵]̵L̲i̲n̲e̲a̲r̲M̲a̲p̲.̲i̲d̲_̲a̲p̲p̲l̲y̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [8338/8829] Replayed Common.LocalClassField.AbstractUnitCohomology
+warning: Common/LocalClassField/AbstractUnitCohomology.lean:214:27: unused variable `hg`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Common/LocalClassField/AbstractUnitCohomology.lean:509:5: unused variable `hg`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [8381/8829] Replayed Common.LocalClassField.AbstractReciprocityCore
+warning: Common/LocalClassField/AbstractReciprocityCore.lean:322:10: 'simp [n, M, K, L, Kcf, Ecf, FiniteCyclicSubextension.fixedRepresentation,
+  FiniteCyclicSubextension.toFiniteAbstractExtension, FiniteAbstractFieldExtension.degree,
+  FiniteAbstractFieldExtension.toFiniteAbstractExtension]' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Common/LocalClassField/AbstractReciprocityCore.lean:322:10: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+⚠ [8401/8829] Replayed Common.LocalClassField.ConcreteNormTransport
+warning: Common/LocalClassField/ConcreteNormTransport.lean:166:0: automatically included section variable(s) unused in theorem `ClassFormation.concreteFiniteNormSubgroup_eq_fieldNormSubgroup`:
+  [ValuativeRel K]
+  [TopologicalSpace K]
+  [IsNonarchimedeanLocalField K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [ValuativeRel K] [TopologicalSpace K] [IsNonarchimedeanLocalField K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [8402/8829] Replayed Common.LocalClassField.ConcreteFiniteArtin
+warning: Common/LocalClassField/ConcreteFiniteArtin.lean:228:0: automatically included section variable(s) unused in theorem `ClassFormation.concreteAbelianArtinHom_surjective`:
+  [ValuativeRel K]
+  [TopologicalSpace K]
+  [IsNonarchimedeanLocalField K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [ValuativeRel K] [TopologicalSpace K] [IsNonarchimedeanLocalField K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [8431/9131] Replayed Common.LocalClassField.HerbrandCardinality
+warning: Common/LocalClassField/HerbrandCardinality.lean:74:12: This simp argument is unused:
+  Rep.FiniteCyclicGroup.moduleCatChainComplex
+
+Hint: Omit it from the simp argument list.
+  simp [R̵e̵p̵.̵F̵i̵n̵i̵t̵e̵C̵y̵c̵l̵i̵c̵G̵r̵o̵u̵p̵.̵m̵o̵d̵u̵l̵e̵C̵a̵t̵C̵h̵a̵i̵n̵C̵o̵m̵p̵l̵e̵x̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵HomologicalComplex.alternatingConst, hj]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Common/LocalClassField/HerbrandCardinality.lean:77:12: This simp argument is unused:
+  Rep.FiniteCyclicGroup.moduleCatChainComplex
+
+Hint: Omit it from the simp argument list.
+  simp [R̵e̵p̵.̵F̵i̵n̵i̵t̵e̵C̵y̵c̵l̵i̵c̵G̵r̵o̵u̵p̵.̵m̵o̵d̵u̵l̵e̵C̵a̵t̵C̵h̵a̵i̵n̵C̵o̵m̵p̵l̵e̵x̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵HomologicalComplex.alternatingConst, hj]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Common/LocalClassField/HerbrandCardinality.lean:176:13: unused variable `hgen`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [8459/9131] Replayed Bench.hard.Apostol_Ch8_Ex13
+warning: Bench/hard/Apostol_Ch8_Ex13.lean:34:8: declaration uses `sorry`
+⚠ [8460/9131] Replayed Bench.hard.Apostol_Ch8_Ex14
+warning: Bench/hard/Apostol_Ch8_Ex14.lean:33:8: declaration uses `sorry`
+⚠ [8461/9131] Replayed Bench.hard.AtiyahMacdonald_Ch10_Ex4
+warning: Bench/hard/AtiyahMacdonald_Ch10_Ex4.lean:35:8: declaration uses `sorry`
+warning: Bench/hard/AtiyahMacdonald_Ch10_Ex4.lean:47:8: declaration uses `sorry`
+⚠ [8462/9131] Replayed Bench.hard.AtiyahMacdonald_Ch10_Ex7
+warning: Bench/hard/AtiyahMacdonald_Ch10_Ex7.lean:41:8: declaration uses `sorry`
+⚠ [8463/9131] Replayed Bench.hard.AtiyahMacdonald_Ch10_Ex9
+warning: Bench/hard/AtiyahMacdonald_Ch10_Ex9.lean:45:8: declaration uses `sorry`
+⚠ [8464/9131] Replayed Bench.hard.AtiyahMacdonald_Ch5_Ex15
+warning: Bench/hard/AtiyahMacdonald_Ch5_Ex15.lean:33:8: declaration uses `sorry`
+⚠ [8465/9131] Replayed Bench.hard.AtiyahMacdonald_Ch8_Ex2
+warning: Bench/hard/AtiyahMacdonald_Ch8_Ex2.lean:33:8: declaration uses `sorry`
+⚠ [8466/9131] Replayed Bench.hard.AtiyahMacdonald_Ch8_Ex3
+warning: Bench/hard/AtiyahMacdonald_Ch8_Ex3.lean:35:8: declaration uses `sorry`
+⚠ [8467/9131] Replayed Bench.hard.AtiyahMacdonald_Ch8_Ex4
+warning: Bench/hard/AtiyahMacdonald_Ch8_Ex4.lean:51:8: declaration uses `sorry`
+warning: Bench/hard/AtiyahMacdonald_Ch8_Ex4.lean:61:8: declaration uses `sorry`
+warning: Bench/hard/AtiyahMacdonald_Ch8_Ex4.lean:72:8: declaration uses `sorry`
+warning: Bench/hard/AtiyahMacdonald_Ch8_Ex4.lean:87:8: declaration uses `sorry`
+⚠ [8468/9131] Replayed Bench.hard.BrinonConrad_Exer_3_4_3
+warning: Bench/hard/BrinonConrad_Exer_3_4_3.lean:64:8: declaration uses `sorry`
+warning: Bench/hard/BrinonConrad_Exer_3_4_3.lean:89:8: declaration uses `sorry`
+⚠ [8469/9131] Replayed Bench.hard.BrinonConrad_Lem_7_1_10
+warning: Bench/hard/BrinonConrad_Lem_7_1_10.lean:56:8: declaration uses `sorry`
+⚠ [8470/9131] Replayed Bench.hard.BrinonConrad_Lem_7_1_5
+warning: Bench/hard/BrinonConrad_Lem_7_1_5.lean:105:8: declaration uses `sorry`
+⚠ [8471/9131] Replayed Bench.hard.BrinonConrad_Lem_7_1_9
+warning: Bench/hard/BrinonConrad_Lem_7_1_9.lean:109:8: declaration uses `sorry`
+⚠ [8472/9131] Replayed Bench.hard.BrinonConrad_Lem_8_2_8
+warning: Bench/hard/BrinonConrad_Lem_8_2_8.lean:71:8: declaration uses `sorry`
+⚠ [8473/9131] Replayed Bench.hard.BrinonConrad_Prop_4_4_6
+warning: Bench/hard/BrinonConrad_Prop_4_4_6.lean:32:8: declaration uses `sorry`
+⚠ [8474/9131] Replayed Bench.hard.BrinonConrad_Prop_4_4_8
+warning: Bench/hard/BrinonConrad_Prop_4_4_8.lean:37:8: declaration uses `sorry`
+warning: Bench/hard/BrinonConrad_Prop_4_4_8.lean:57:8: declaration uses `sorry`
+⚠ [8475/9131] Replayed Bench.hard.BrinonConrad_Prop_7_1_11
+warning: Bench/hard/BrinonConrad_Prop_7_1_11.lean:63:8: declaration uses `sorry`
+⚠ [8476/9131] Replayed Bench.hard.BrinonConrad_Prop_8_2_10
+warning: Bench/hard/BrinonConrad_Prop_8_2_10.lean:156:8: declaration uses `sorry`
+⚠ [8477/9131] Replayed Bench.hard.BrinonConrad_Prop_8_3_4
+warning: Bench/hard/BrinonConrad_Prop_8_3_4.lean:158:8: declaration uses `sorry`
+⚠ [8478/9131] Replayed Bench.hard.BrinonConrad_Prop_9_1_1
+warning: Bench/hard/BrinonConrad_Prop_9_1_1.lean:56:8: declaration uses `sorry`
+⚠ [8479/9131] Replayed Bench.hard.BrinonConrad_Prop_9_1_2
+warning: Bench/hard/BrinonConrad_Prop_9_1_2.lean:54:8: declaration uses `sorry`
+⚠ [8480/9131] Replayed Bench.hard.BrinonConrad_Thm_2_2_7
+warning: Bench/hard/BrinonConrad_Thm_2_2_7.lean:160:8: declaration uses `sorry`
+warning: Bench/hard/BrinonConrad_Thm_2_2_7.lean:190:8: declaration uses `sorry`
+⚠ [8481/9131] Replayed Bench.hard.BrinonConrad_Thm_2_4_6
+warning: Bench/hard/BrinonConrad_Thm_2_4_6.lean:143:8: declaration uses `sorry`
+⚠ [8486/9131] Replayed Bench.hard.BrinonConrad_Thm_4_4_13
+warning: Bench/hard/BrinonConrad_Thm_4_4_13.lean:38:8: declaration uses `sorry`
+⚠ [8487/9131] Replayed Bench.hard.BrinonConrad_Thm_8_3_6
+warning: Bench/hard/BrinonConrad_Thm_8_3_6.lean:116:8: declaration uses `sorry`
+⚠ [8488/9131] Replayed Bench.hard.Cox_Extra
+warning: Bench/hard/Cox_Extra.lean:32:8: declaration uses `sorry`
+⚠ [8489/9131] Replayed Bench.hard.Cox_P28
+warning: Bench/hard/Cox_P28.lean:111:8: declaration uses `sorry`
+warning: Bench/hard/Cox_P28.lean:111:8: The namespace 'Cox_P28' is duplicated in the declaration 'Cox_P28.Cox_P28.statement'
+
+Note: This linter can be disabled with `set_option linter.dupNamespace false`
+⚠ [8490/9131] Replayed Bench.hard.Cox_P2_1
+warning: Bench/hard/Cox_P2_1.lean:24:8: declaration uses `sorry`
+⚠ [8491/9131] Replayed Bench.hard.Cox_P2_2
+warning: Bench/hard/Cox_P2_2.lean:25:8: declaration uses `sorry`
+⚠ [8492/9131] Replayed Bench.hard.Cox_P3
+warning: Bench/hard/Cox_P3.lean:25:8: declaration uses `sorry`
+⚠ [8493/9131] Replayed Bench.hard.Cox_P31
+warning: Bench/hard/Cox_P31.lean:101:4: The namespace 'Cox_P31' is duplicated in the declaration 'Cox_P31.Cox_P31.repValues'
+
+Note: This linter can be disabled with `set_option linter.dupNamespace false`
+warning: Bench/hard/Cox_P31.lean:121:4: The namespace 'Cox_P31' is duplicated in the declaration 'Cox_P31.Cox_P31.IsJacobiChar'
+
+Note: This linter can be disabled with `set_option linter.dupNamespace false`
+warning: Bench/hard/Cox_P31.lean:128:8: declaration uses `sorry`
+warning: Bench/hard/Cox_P31.lean:128:8: The namespace 'Cox_P31' is duplicated in the declaration 'Cox_P31.Cox_P31.statement_i'
+
+Note: This linter can be disabled with `set_option linter.dupNamespace false`
+warning: Bench/hard/Cox_P31.lean:137:8: declaration uses `sorry`
+warning: Bench/hard/Cox_P31.lean:137:8: The namespace 'Cox_P31' is duplicated in the declaration 'Cox_P31.Cox_P31.statement_ii'
+
+Note: This linter can be disabled with `set_option linter.dupNamespace false`
+warning: Bench/hard/Cox_P31.lean:146:8: declaration uses `sorry`
+warning: Bench/hard/Cox_P31.lean:146:8: The namespace 'Cox_P31' is duplicated in the declaration 'Cox_P31.Cox_P31.statement'
+
+Note: This linter can be disabled with `set_option linter.dupNamespace false`
+⚠ [8494/9131] Replayed Bench.hard.GTM106Arith_Ch3_P86
+warning: Bench/hard/GTM106Arith_Ch3_P86.lean:162:8: declaration uses `sorry`
+warning: Bench/hard/GTM106Arith_Ch3_P86.lean:168:8: declaration uses `sorry`
+warning: Bench/hard/GTM106Arith_Ch3_P86.lean:176:8: declaration uses `sorry`
+⚠ [8495/9131] Replayed Bench.hard.GTM106Arith_Ch5_P138a
+warning: Bench/hard/GTM106Arith_Ch5_P138a.lean:32:8: declaration uses `sorry`
+⚠ [8496/9131] Replayed Bench.hard.GTM106Arith_Ch5_P142
+warning: Bench/hard/GTM106Arith_Ch5_P142.lean:148:8: declaration uses `sorry`
+⚠ [8497/9131] Replayed Bench.hard.GTM106Arith_Ch5_P143
+warning: Bench/hard/GTM106Arith_Ch5_P143.lean:116:8: declaration uses `sorry`
+⚠ [8500/9131] Replayed Bench.hard.GTM106Arith_Ch8_P221
+warning: Bench/hard/GTM106Arith_Ch8_P221.lean:88:8: declaration uses `sorry`
+⚠ [8502/9131] Replayed Bench.hard.GTM106_Ch3_Cor_9_4
+warning: Bench/hard/GTM106_Ch3_Cor_9_4.lean:98:8: declaration uses `sorry`
+⚠ [8503/9131] Replayed Bench.hard.GTM106_Ch3_Ex_3_18
+warning: Bench/hard/GTM106_Ch3_Ex_3_18.lean:98:8: declaration uses `sorry`
+warning: Bench/hard/GTM106_Ch3_Ex_3_18.lean:121:8: declaration uses `sorry`
+⚠ [8504/9131] Replayed Bench.hard.GTM106_Ch3_Isogeny_Thm_7_7
+warning: Bench/hard/GTM106_Ch3_Isogeny_Thm_7_7.lean:71:8: declaration uses `sorry`
+⚠ [8505/9131] Replayed Bench.hard.Greenberg_Ex_1_9
+warning: Bench/hard/Greenberg_Ex_1_9.lean:55:8: declaration uses `sorry`
+⚠ [8506/9131] Replayed Bench.hard.JonesJones_Ex_10_27
+warning: Bench/hard/JonesJones_Ex_10_27.lean:43:8: declaration uses `sorry`
+⚠ [8507/9131] Replayed Bench.hard.JonesJones_Ex_6_10
+warning: Bench/hard/JonesJones_Ex_6_10.lean:31:8: declaration uses `sorry`
+⚠ [8508/9131] Replayed Bench.hard.JonesJones_Ex_6_20
+warning: Bench/hard/JonesJones_Ex_6_20.lean:36:8: declaration uses `sorry`
+⚠ [8509/9131] Replayed Bench.hard.JonesJones_Ex_6_24
+warning: Bench/hard/JonesJones_Ex_6_24.lean:36:8: declaration uses `sorry`
+warning: Bench/hard/JonesJones_Ex_6_24.lean:43:8: declaration uses `sorry`
+⚠ [8510/9131] Replayed Bench.hard.JonesJones_Ex_6_26
+warning: Bench/hard/JonesJones_Ex_6_26.lean:36:8: declaration uses `sorry`
+warning: Bench/hard/JonesJones_Ex_6_26.lean:45:8: declaration uses `sorry`
+warning: Bench/hard/JonesJones_Ex_6_26.lean:54:8: declaration uses `sorry`
+⚠ [8511/9131] Replayed Bench.hard.JonesJones_Ex_7_20
+warning: Bench/hard/JonesJones_Ex_7_20.lean:30:8: declaration uses `sorry`
+⚠ [8512/9131] Replayed Bench.hard.JonesJones_Ex_8_26
+warning: Bench/hard/JonesJones_Ex_8_26.lean:30:8: declaration uses `sorry`
+warning: Bench/hard/JonesJones_Ex_8_26.lean:41:8: declaration uses `sorry`
+⚠ [8513/9131] Replayed Bench.hard.JonesJones_Ex_9_13
+warning: Bench/hard/JonesJones_Ex_9_13.lean:38:8: declaration uses `sorry`
+⚠ [8514/9131] Replayed Bench.hard.JonesJones_Ex_9_21
+warning: Bench/hard/JonesJones_Ex_9_21.lean:45:8: declaration uses `sorry`
+⚠ [8515/9131] Replayed Bench.hard.Neukirch_ANT_II_2_Ex9
+warning: Bench/hard/Neukirch_ANT_II_2_Ex9.lean:42:8: declaration uses `sorry`
+⚠ [8516/9131] Replayed Bench.hard.Neukirch_ANT_II_4_5
+warning: Bench/hard/Neukirch_ANT_II_4_5.lean:116:8: declaration uses `sorry`
+warning: Bench/hard/Neukirch_ANT_II_4_5.lean:189:8: declaration uses `sorry`
+⚠ [8518/9131] Replayed Bench.hard.Neukirch_ANT_II_4_Ex1
+warning: Bench/hard/Neukirch_ANT_II_4_Ex1.lean:54:8: declaration uses `sorry`
+⚠ [8519/9131] Replayed Bench.hard.Neukirch_ANT_II_5_2
+warning: Bench/hard/Neukirch_ANT_II_5_2.lean:65:8: declaration uses `sorry`
+⚠ [8521/9131] Replayed Bench.hard.Neukirch_ANT_IV_6_Ex10
+warning: Bench/hard/Neukirch_ANT_IV_6_Ex10.lean:147:8: declaration uses `sorry`
+⚠ [8522/9131] Replayed Common.ClassField.Modulation
+warning: Common/ClassField/Modulation.lean:290:0: automatically included section variable(s) unused in theorem `LeanNTBench.ClassField.Sec6B.IV_6_ex18.hyp18All_imp_hyp18`:
+  [IsTopologicalGroup G]
+  [CompactSpace G]
+  [TotallyDisconnectedSpace G]
+  [T2Space G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsTopologicalGroup G] [CompactSpace G] [TotallyDisconnectedSpace G] [T2Space G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Common/ClassField/Modulation.lean:436:0: automatically included section variable(s) unused in theorem `LeanNTBench.ClassField.Sec6B.IV_6_ex20.subgroupOf_isOpen`:
+  [IsTopologicalGroup G]
+  [CompactSpace G]
+  [TotallyDisconnectedSpace G]
+  [T2Space G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsTopologicalGroup G] [CompactSpace G] [TotallyDisconnectedSpace G] [T2Space G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Common/ClassField/Modulation.lean:488:0: automatically included section variable(s) unused in theorem `LeanNTBench.ClassField.Sec6B.IV_6_ex20.stabilizer_le_map`:
+  [IsTopologicalGroup G]
+  [CompactSpace G]
+  [TotallyDisconnectedSpace G]
+  [T2Space G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsTopologicalGroup G] [CompactSpace G] [TotallyDisconnectedSpace G] [T2Space G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Common/ClassField/Modulation.lean:510:0: automatically included section variable(s) unused in theorem `LeanNTBench.ClassField.Sec6B.IV_6_ex20.stabilizerConj_continuous`:
+  [CompactSpace G]
+  [TotallyDisconnectedSpace G]
+  [T2Space G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompactSpace G] [TotallyDisconnectedSpace G] [T2Space G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Common/ClassField/Modulation.lean:577:0: automatically included section variable(s) unused in theorem `LeanNTBench.ClassField.Sec6B.IV_6_ex20.normSubgroup_antitone`:
+  [IsTopologicalGroup G]
+  [CompactSpace G]
+  [TotallyDisconnectedSpace G]
+  [T2Space G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsTopologicalGroup G] [CompactSpace G] [TotallyDisconnectedSpace G] [T2Space G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Common/ClassField/Modulation.lean:614:0: automatically included section variable(s) unused in theorem `LeanNTBench.ClassField.Sec6B.IV_6_ex20.actionKernel_isOpen`:
+  [IsTopologicalGroup G]
+  [CompactSpace G]
+  [TotallyDisconnectedSpace G]
+  [T2Space G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsTopologicalGroup G] [CompactSpace G] [TotallyDisconnectedSpace G] [T2Space G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Common/ClassField/Modulation.lean:621:0: automatically included section variable(s) unused in theorem `LeanNTBench.ClassField.Sec6B.IV_6_ex20.actionKernel_le_stabilizer`:
+  [IsTopologicalGroup G]
+  [CompactSpace G]
+  [TotallyDisconnectedSpace G]
+  [T2Space G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsTopologicalGroup G] [CompactSpace G] [TotallyDisconnectedSpace G] [T2Space G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Common/ClassField/Modulation.lean:656:8: automatically included section variable(s) unused in theorem `LeanNTBench.ClassField.Sec6B.IV_6_ex20.quotientPointMap_mk`:
+  [IsTopologicalGroup G]
+  [CompactSpace G]
+  [TotallyDisconnectedSpace G]
+  [T2Space G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsTopologicalGroup G] [CompactSpace G] [TotallyDisconnectedSpace G] [T2Space G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Common/ClassField/Modulation.lean:724:0: automatically included section variable(s) unused in theorem `LeanNTBench.ClassField.Sec6B.IV_6_ex20.connectedMap_surjective`:
+  [IsTopologicalGroup G]
+  [CompactSpace G]
+  [TotallyDisconnectedSpace G]
+  [T2Space G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsTopologicalGroup G] [CompactSpace G] [TotallyDisconnectedSpace G] [T2Space G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Common/ClassField/Modulation.lean:731:0: automatically included section variable(s) unused in theorem `LeanNTBench.ClassField.Sec6B.IV_6_ex20.actionKernel_le_of_surjective`:
+  [IsTopologicalGroup G]
+  [CompactSpace G]
+  [TotallyDisconnectedSpace G]
+  [T2Space G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsTopologicalGroup G] [CompactSpace G] [TotallyDisconnectedSpace G] [T2Space G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Common/ClassField/Modulation.lean:912:0: automatically included section variable(s) unused in theorem `LeanNTBench.ClassField.Sec6B.IV_6_ex20.fiberObj_cartesian`:
+  [IsTopologicalGroup G]
+  [CompactSpace G]
+  [TotallyDisconnectedSpace G]
+  [T2Space G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsTopologicalGroup G] [CompactSpace G] [TotallyDisconnectedSpace G] [T2Space G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Common/ClassField/Modulation.lean:1050:0: automatically included section variable(s) unused in theorem `LeanNTBench.ClassField.Sec6B.IV_6_ex20.fiberObj_cartesian_swap`:
+  [IsTopologicalGroup G]
+  [CompactSpace G]
+  [TotallyDisconnectedSpace G]
+  [T2Space G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsTopologicalGroup G] [CompactSpace G] [TotallyDisconnectedSpace G] [T2Space G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [8523/9131] Replayed Bench.hard.Neukirch_ANT_IV_6_Ex17
+warning: Bench/hard/Neukirch_ANT_IV_6_Ex17.lean:285:8: declaration uses `sorry`
+⚠ [8526/9131] Replayed Bench.hard.Neukirch_ANT_IV_6_Ex7
+warning: Bench/hard/Neukirch_ANT_IV_6_Ex7.lean:42:8: declaration uses `sorry`
+warning: Bench/hard/Neukirch_ANT_IV_6_Ex7.lean:59:8: declaration uses `sorry`
+⚠ [8527/9131] Replayed Bench.hard.Neukirch_ANT_IV_6_Ex8
+warning: Bench/hard/Neukirch_ANT_IV_6_Ex8.lean:73:8: declaration uses `sorry`
+warning: Bench/hard/Neukirch_ANT_IV_6_Ex8.lean:97:8: declaration uses `sorry`
+⚠ [8528/9131] Replayed Bench.hard.Neukirch_ANT_IV_6_Ex9
+warning: Bench/hard/Neukirch_ANT_IV_6_Ex9.lean:136:8: declaration uses `sorry`
+⚠ [8529/9131] Replayed Bench.hard.Neukirch_ANT_I_12_12
+warning: Bench/hard/Neukirch_ANT_I_12_12.lean:77:8: declaration uses `sorry`
+⚠ [8530/9131] Replayed Bench.hard.Neukirch_ANT_VII_1_Ex5
+warning: Bench/hard/Neukirch_ANT_VII_1_Ex5.lean:48:8: declaration uses `sorry`
+⚠ [8531/9131] Replayed Bench.hard.Neukirch_ANT_VII_6_Ex1
+warning: Bench/hard/Neukirch_ANT_VII_6_Ex1.lean:63:8: declaration uses `sorry`
+⚠ [8534/9131] Replayed Bench.hard.Neukirch_ANT_VI_3_Ex1
+warning: Bench/hard/Neukirch_ANT_VI_3_Ex1.lean:40:8: declaration uses `sorry`
+⚠ [8540/9131] Replayed Bench.hard.Neukirch_ANT_V_3_Ex4
+warning: Bench/hard/Neukirch_ANT_V_3_Ex4.lean:31:8: declaration uses `sorry`
+⚠ [8543/9131] Replayed Bench.hard.PanPan_P337_Ex19
+warning: Bench/hard/PanPan_P337_Ex19.lean:40:8: declaration uses `sorry`
+⚠ [8544/9131] Replayed Bench.hard.PanPan_P396_Ex3
+warning: Bench/hard/PanPan_P396_Ex3.lean:46:8: declaration uses `sorry`
+⚠ [8545/9131] Replayed Bench.hard.PanPan_P436_Ex1
+warning: Bench/hard/PanPan_P436_Ex1.lean:53:8: declaration uses `sorry`
+⚠ [8547/9131] Replayed Bench.hard.PanPan_P437_Ex5
+warning: Bench/hard/PanPan_P437_Ex5.lean:43:8: declaration uses `sorry`
+⚠ [8548/9131] Replayed Bench.hard.PanPan_P438_Ex9
+warning: Bench/hard/PanPan_P438_Ex9.lean:39:8: declaration uses `sorry`
+⚠ [8549/9131] Replayed Bench.hard.Rubin_Cor_6_4
+warning: Bench/hard/Rubin_Cor_6_4.lean:109:8: declaration uses `sorry`
+⚠ [8550/9131] Replayed Bench.hard.Rubin_Thm_2_3
+warning: Bench/hard/Rubin_Thm_2_3.lean:176:8: declaration uses `sorry`
+⚠ [8551/9131] Replayed Bench.hard.Rubin_Thm_7_3
+warning: Bench/hard/Rubin_Thm_7_3.lean:155:8: declaration uses `sorry`
+⚠ [8552/9131] Replayed Bench.hard.SilvermanTate_Ch3_Ex_3_8
+warning: Bench/hard/SilvermanTate_Ch3_Ex_3_8.lean:66:8: declaration uses `sorry`
+warning: Bench/hard/SilvermanTate_Ch3_Ex_3_8.lean:73:8: declaration uses `sorry`
+warning: Bench/hard/SilvermanTate_Ch3_Ex_3_8.lean:80:8: declaration uses `sorry`
+⚠ [8553/9131] Replayed Bench.hard.SilvermanTate_Ch3_Lemma_3_4
+warning: Bench/hard/SilvermanTate_Ch3_Lemma_3_4.lean:52:8: declaration uses `sorry`
+⚠ [8554/9131] Replayed Bench.hard.SilvermanTate_Ex4_12
+warning: Bench/hard/SilvermanTate_Ex4_12.lean:63:8: declaration uses `sorry`
+⚠ [8555/9131] Replayed Bench.hard.SilvermanTate_Ex4_3
+warning: Bench/hard/SilvermanTate_Ex4_3.lean:33:8: declaration uses `sorry`
+warning: Bench/hard/SilvermanTate_Ex4_3.lean:40:8: declaration uses `sorry`
+warning: Bench/hard/SilvermanTate_Ex4_3.lean:48:8: declaration uses `sorry`
+⚠ [8556/9131] Replayed Bench.hard.SilvermanTate_Extra1
+warning: Bench/hard/SilvermanTate_Extra1.lean:40:8: declaration uses `sorry`
+⚠ [8557/9131] Replayed Bench.hard.SilvermanTate_P197_thm_5_12
+warning: Bench/hard/SilvermanTate_P197_thm_5_12.lean:32:8: declaration uses `sorry`
+⚠ [8558/9131] Replayed Bench.hard.SilvermanTate_P203_ex_5_6
+warning: Bench/hard/SilvermanTate_P203_ex_5_6.lean:34:8: declaration uses `sorry`
+warning: Bench/hard/SilvermanTate_P203_ex_5_6.lean:45:8: declaration uses `sorry`
+⚠ [8559/9131] Replayed Bench.hard.SilvermanTate_P204_ex_5_9
+warning: Bench/hard/SilvermanTate_P204_ex_5_9.lean:33:8: declaration uses `sorry`
+warning: Bench/hard/SilvermanTate_P204_ex_5_9.lean:44:8: declaration uses `sorry`
+⚠ [8560/9131] Replayed Bench.hard.SilvermanTate_P211_kronecker_weber_special
+warning: Bench/hard/SilvermanTate_P211_kronecker_weber_special.lean:38:8: declaration uses `sorry`
+⚠ [8561/9131] Replayed Bench.hard.SilvermanTate_P236_thm_6_19
+warning: Bench/hard/SilvermanTate_P236_thm_6_19.lean:62:8: declaration uses `sorry`
+⚠ [8562/9131] Replayed Bench.hard.SilvermanTate_ST_2_5_NagellLutz
+warning: Bench/hard/SilvermanTate_ST_2_5_NagellLutz.lean:42:8: declaration uses `sorry`
+⚠ [8563/9131] Replayed Bench.hard.SilvermanTate_ST_2_7_MazurConverse
+warning: Bench/hard/SilvermanTate_ST_2_7_MazurConverse.lean:39:8: declaration uses `sorry`
+warning: Bench/hard/SilvermanTate_ST_2_7_MazurConverse.lean:51:8: declaration uses `sorry`
+⚠ [8564/9131] Replayed Bench.hard.SilvermanTate_Thm4_2
+warning: Bench/hard/SilvermanTate_Thm4_2.lean:36:8: declaration uses `sorry`
+warning: Bench/hard/SilvermanTate_Thm4_2.lean:49:8: declaration uses `sorry`
+⚠ [8565/9131] Replayed Bench.medium.AlgNTex_1_4_16
+warning: Bench/medium/AlgNTex_1_4_16.lean:21:8: declaration uses `sorry`
+⚠ [8566/9131] Replayed Bench.medium.AlgNTex_2_3_4
+warning: Bench/medium/AlgNTex_2_3_4.lean:32:8: declaration uses `sorry`
+⚠ [8567/9131] Replayed Bench.medium.AlgNTex_2_3_5
+warning: Bench/medium/AlgNTex_2_3_5.lean:33:8: declaration uses `sorry`
+⚠ [8568/9131] Replayed Bench.medium.AlgNTex_2_5_8
+warning: Bench/medium/AlgNTex_2_5_8.lean:26:8: declaration uses `sorry`
+⚠ [8569/9131] Replayed Bench.medium.AlgNTex_3_2_5
+warning: Bench/medium/AlgNTex_3_2_5.lean:32:8: declaration uses `sorry`
+⚠ [8570/9131] Replayed Bench.medium.AlgNTex_4_1_3
+warning: Bench/medium/AlgNTex_4_1_3.lean:24:0: declaration uses `sorry`
+warning: Bench/medium/AlgNTex_4_1_3.lean:31:8: declaration uses `sorry`
+⚠ [8571/9131] Replayed Bench.medium.AlgNTex_4_5_6c
+warning: Bench/medium/AlgNTex_4_5_6c.lean:25:0: declaration uses `sorry`
+warning: Bench/medium/AlgNTex_4_5_6c.lean:35:6: declaration uses `sorry`
+warning: Bench/medium/AlgNTex_4_5_6c.lean:41:6: declaration uses `sorry`
+warning: Bench/medium/AlgNTex_4_5_6c.lean:66:8: declaration uses `sorry`
+⚠ [8572/9131] Replayed Bench.medium.AlgNTex_6_5_1
+warning: Bench/medium/AlgNTex_6_5_1.lean:21:0: declaration uses `sorry`
+warning: Bench/medium/AlgNTex_6_5_1.lean:24:8: declaration uses `sorry`
+⚠ [8573/9131] Replayed Bench.medium.AlgNTex_6_5_16
+warning: Bench/medium/AlgNTex_6_5_16.lean:21:0: declaration uses `sorry`
+warning: Bench/medium/AlgNTex_6_5_16.lean:24:8: declaration uses `sorry`
+⚠ [8574/9131] Replayed Bench.medium.AlgNTex_7_3_2b
+warning: Bench/medium/AlgNTex_7_3_2b.lean:22:8: declaration uses `sorry`
+⚠ [8575/9131] Replayed Bench.medium.AlgNTex_7_6_23
+warning: Bench/medium/AlgNTex_7_6_23.lean:25:0: declaration uses `sorry`
+warning: Bench/medium/AlgNTex_7_6_23.lean:29:8: declaration uses `sorry`
+⚠ [8576/9131] Replayed Bench.medium.AlgNTex_7_6_24
+warning: Bench/medium/AlgNTex_7_6_24.lean:25:0: declaration uses `sorry`
+warning: Bench/medium/AlgNTex_7_6_24.lean:29:8: declaration uses `sorry`
+⚠ [8577/9131] Replayed Bench.medium.AlgNTex_7_6_25
+warning: Bench/medium/AlgNTex_7_6_25.lean:25:0: declaration uses `sorry`
+warning: Bench/medium/AlgNTex_7_6_25.lean:29:8: declaration uses `sorry`
+⚠ [8578/9131] Replayed Bench.medium.AlgNTex_9_1_5
+warning: Bench/medium/AlgNTex_9_1_5.lean:30:8: declaration uses `sorry`
+⚠ [8579/9131] Replayed Bench.medium.Apostol_Ch10_Ex14
+warning: Bench/medium/Apostol_Ch10_Ex14.lean:43:8: declaration uses `sorry`
+⚠ [8580/9131] Replayed Bench.medium.Apostol_Ch10_Ex7
+warning: Bench/medium/Apostol_Ch10_Ex7.lean:33:8: declaration uses `sorry`
+⚠ [8581/9131] Replayed Bench.medium.Apostol_Ch10_Ex8
+warning: Bench/medium/Apostol_Ch10_Ex8.lean:41:8: declaration uses `sorry`
+⚠ [8582/9131] Replayed Bench.medium.Apostol_Ch10_Ex9
+warning: Bench/medium/Apostol_Ch10_Ex9.lean:40:8: declaration uses `sorry`
+⚠ [8583/9131] Replayed Bench.medium.Apostol_Ch11_Ex1
+warning: Bench/medium/Apostol_Ch11_Ex1.lean:41:8: declaration uses `sorry`
+warning: Bench/medium/Apostol_Ch11_Ex1.lean:65:8: declaration uses `sorry`
+⚠ [8584/9131] Replayed Bench.medium.Apostol_Ch11_Ex11
+warning: Bench/medium/Apostol_Ch11_Ex11.lean:48:8: declaration uses `sorry`
+⚠ [8585/9131] Replayed Bench.medium.Apostol_Ch11_Ex13
+warning: Bench/medium/Apostol_Ch11_Ex13.lean:38:8: declaration uses `sorry`
+⚠ [8586/9131] Replayed Bench.medium.Apostol_Ch11_Ex15
+warning: Bench/medium/Apostol_Ch11_Ex15.lean:36:8: declaration uses `sorry`
+⚠ [8587/9131] Replayed Bench.medium.Apostol_Ch11_Ex17
+warning: Bench/medium/Apostol_Ch11_Ex17.lean:38:8: declaration uses `sorry`
+⚠ [8588/9131] Replayed Bench.medium.Apostol_Ch11_Ex3
+warning: Bench/medium/Apostol_Ch11_Ex3.lean:40:8: declaration uses `sorry`
+warning: Bench/medium/Apostol_Ch11_Ex3.lean:45:8: declaration uses `sorry`
+⚠ [8589/9131] Replayed Bench.medium.Apostol_Ch11_Ex4
+warning: Bench/medium/Apostol_Ch11_Ex4.lean:36:8: declaration uses `sorry`
+⚠ [8590/9131] Replayed Bench.medium.Apostol_Ch13_Ex13
+warning: Bench/medium/Apostol_Ch13_Ex13.lean:36:8: declaration uses `sorry`
+⚠ [8591/9131] Replayed Bench.medium.Apostol_Ch13_Ex2
+warning: Bench/medium/Apostol_Ch13_Ex2.lean:41:8: declaration uses `sorry`
+⚠ [8592/9131] Replayed Bench.medium.Apostol_Ch13_Ex9
+warning: Bench/medium/Apostol_Ch13_Ex9.lean:35:8: declaration uses `sorry`
+warning: Bench/medium/Apostol_Ch13_Ex9.lean:59:8: declaration uses `sorry`
+⚠ [8593/9131] Replayed Bench.medium.Apostol_Ch14_Ex11
+warning: Bench/medium/Apostol_Ch14_Ex11.lean:33:8: declaration uses `sorry`
+warning: Bench/medium/Apostol_Ch14_Ex11.lean:48:8: declaration uses `sorry`
+warning: Bench/medium/Apostol_Ch14_Ex11.lean:64:8: declaration uses `sorry`
+⚠ [8594/9131] Replayed Bench.medium.Apostol_Ch14_Ex2
+warning: Bench/medium/Apostol_Ch14_Ex2.lean:37:8: declaration uses `sorry`
+⚠ [8595/9131] Replayed Bench.medium.Apostol_Ch14_Ex4
+warning: Bench/medium/Apostol_Ch14_Ex4.lean:40:8: declaration uses `sorry`
+⚠ [8596/9131] Replayed Bench.medium.Apostol_Ch3_Ex10
+warning: Bench/medium/Apostol_Ch3_Ex10.lean:30:8: declaration uses `sorry`
+⚠ [8597/9131] Replayed Bench.medium.Apostol_Ch3_Ex12
+warning: Bench/medium/Apostol_Ch3_Ex12.lean:37:8: declaration uses `sorry`
+⚠ [8598/9131] Replayed Bench.medium.Apostol_Ch3_Ex2
+warning: Bench/medium/Apostol_Ch3_Ex2.lean:35:8: declaration uses `sorry`
+⚠ [8599/9131] Replayed Bench.medium.Apostol_Ch3_Ex24
+warning: Bench/medium/Apostol_Ch3_Ex24.lean:27:8: declaration uses `sorry`
+⚠ [8600/9131] Replayed Bench.medium.Apostol_Ch3_Ex26
+warning: Bench/medium/Apostol_Ch3_Ex26.lean:28:8: declaration uses `sorry`
+⚠ [8601/9131] Replayed Bench.medium.Apostol_Ch3_Ex3
+warning: Bench/medium/Apostol_Ch3_Ex3.lean:33:8: declaration uses `sorry`
+⚠ [8602/9131] Replayed Bench.medium.Apostol_Ch3_Ex4
+warning: Bench/medium/Apostol_Ch3_Ex4.lean:32:8: declaration uses `sorry`
+warning: Bench/medium/Apostol_Ch3_Ex4.lean:41:8: declaration uses `sorry`
+⚠ [8603/9131] Replayed Bench.medium.Apostol_Ch3_Ex6
+warning: Bench/medium/Apostol_Ch3_Ex6.lean:38:8: declaration uses `sorry`
+⚠ [8604/9131] Replayed Bench.medium.Apostol_Ch3_Ex8
+warning: Bench/medium/Apostol_Ch3_Ex8.lean:31:8: declaration uses `sorry`
+⚠ [8605/9131] Replayed Bench.medium.Apostol_Ch4_Ex20
+warning: Bench/medium/Apostol_Ch4_Ex20.lean:38:8: declaration uses `sorry`
+⚠ [8606/9131] Replayed Bench.medium.Apostol_Ch4_Ex21
+warning: Bench/medium/Apostol_Ch4_Ex21.lean:29:8: declaration uses `sorry`
+⚠ [8607/9131] Replayed Bench.medium.Apostol_Ch5_Ex14
+warning: Bench/medium/Apostol_Ch5_Ex14.lean:27:8: declaration uses `sorry`
+⚠ [8608/9131] Replayed Bench.medium.Apostol_Ch5_Ex17
+warning: Bench/medium/Apostol_Ch5_Ex17.lean:35:8: declaration uses `sorry`
+⚠ [8609/9131] Replayed Bench.medium.Apostol_Ch5_Ex21
+warning: Bench/medium/Apostol_Ch5_Ex21.lean:26:8: declaration uses `sorry`
+⚠ [8610/9131] Replayed Bench.medium.Apostol_Ch5_Ex22
+warning: Bench/medium/Apostol_Ch5_Ex22.lean:26:8: declaration uses `sorry`
+warning: Bench/medium/Apostol_Ch5_Ex22.lean:39:8: declaration uses `sorry`
+warning: Bench/medium/Apostol_Ch5_Ex22.lean:49:8: declaration uses `sorry`
+⚠ [8611/9131] Replayed Bench.medium.Apostol_Ch6_Ex15
+warning: Bench/medium/Apostol_Ch6_Ex15.lean:28:8: declaration uses `sorry`
+⚠ [8612/9131] Replayed Bench.medium.Apostol_Ch6_Ex16
+warning: Bench/medium/Apostol_Ch6_Ex16.lean:36:8: declaration uses `sorry`
+⚠ [8613/9131] Replayed Bench.medium.Apostol_Ch6_Ex17
+warning: Bench/medium/Apostol_Ch6_Ex17.lean:26:8: declaration uses `sorry`
+warning: Bench/medium/Apostol_Ch6_Ex17.lean:37:8: declaration uses `sorry`
+⚠ [8614/9131] Replayed Bench.medium.Apostol_Ch6_Ex18
+warning: Bench/medium/Apostol_Ch6_Ex18.lean:29:8: declaration uses `sorry`
+warning: Bench/medium/Apostol_Ch6_Ex18.lean:43:8: declaration uses `sorry`
+⚠ [8615/9131] Replayed Bench.medium.Apostol_Ch7_Ex8
+warning: Bench/medium/Apostol_Ch7_Ex8.lean:31:8: declaration uses `sorry`
+⚠ [8616/9131] Replayed Bench.medium.Apostol_Ch8_Ex1
+warning: Bench/medium/Apostol_Ch8_Ex1.lean:30:8: declaration uses `sorry`
+⚠ [8617/9131] Replayed Bench.medium.Apostol_Ch8_Ex15
+warning: Bench/medium/Apostol_Ch8_Ex15.lean:45:8: declaration uses `sorry`
+warning: Bench/medium/Apostol_Ch8_Ex15.lean:56:8: declaration uses `sorry`
+warning: Bench/medium/Apostol_Ch8_Ex15.lean:66:8: declaration uses `sorry`
+warning: Bench/medium/Apostol_Ch8_Ex15.lean:80:8: declaration uses `sorry`
+⚠ [8618/9131] Replayed Bench.medium.Apostol_Ch8_Ex16
+warning: Bench/medium/Apostol_Ch8_Ex16.lean:36:8: declaration uses `sorry`
+warning: Bench/medium/Apostol_Ch8_Ex16.lean:50:8: declaration uses `sorry`
+⚠ [8619/9131] Replayed Bench.medium.Apostol_Ch8_Ex2
+warning: Bench/medium/Apostol_Ch8_Ex2.lean:38:8: declaration uses `sorry`
+⚠ [8620/9131] Replayed Bench.medium.Apostol_Ch8_Ex3
+warning: Bench/medium/Apostol_Ch8_Ex3.lean:42:8: declaration uses `sorry`
+warning: Bench/medium/Apostol_Ch8_Ex3.lean:53:8: declaration uses `sorry`
+warning: Bench/medium/Apostol_Ch8_Ex3.lean:68:8: declaration uses `sorry`
+⚠ [8621/9131] Replayed Bench.medium.Apostol_Ch8_Ex5
+warning: Bench/medium/Apostol_Ch8_Ex5.lean:36:8: declaration uses `sorry`
+⚠ [8622/9131] Replayed Bench.medium.Apostol_Ch9_Ex5
+warning: Bench/medium/Apostol_Ch9_Ex5.lean:31:8: declaration uses `sorry`
+warning: Bench/medium/Apostol_Ch9_Ex5.lean:41:8: declaration uses `sorry`
+⚠ [8623/9131] Replayed Bench.medium.Apostol_Ch9_Ex6
+warning: Bench/medium/Apostol_Ch9_Ex6.lean:25:8: declaration uses `sorry`
+⚠ [8624/9131] Replayed Bench.medium.Apostol_Ch9_Ex7
+warning: Bench/medium/Apostol_Ch9_Ex7.lean:25:8: declaration uses `sorry`
+warning: Bench/medium/Apostol_Ch9_Ex7.lean:33:8: declaration uses `sorry`
+warning: Bench/medium/Apostol_Ch9_Ex7.lean:42:8: declaration uses `sorry`
+warning: Bench/medium/Apostol_Ch9_Ex7.lean:53:8: declaration uses `sorry`
+warning: Bench/medium/Apostol_Ch9_Ex7.lean:61:8: declaration uses `sorry`
+⚠ [8625/9131] Replayed Bench.medium.Apostol_Ch9_Ex8
+warning: Bench/medium/Apostol_Ch9_Ex8.lean:25:8: declaration uses `sorry`
+warning: Bench/medium/Apostol_Ch9_Ex8.lean:35:8: declaration uses `sorry`
+⚠ [8626/9131] Replayed Bench.medium.Apostol_Ch9_Ex9
+warning: Bench/medium/Apostol_Ch9_Ex9.lean:37:8: declaration uses `sorry`
+⚠ [8627/9131] Replayed Bench.medium.AtiyahMacdonald_Ch2_Ex12
+warning: Bench/medium/AtiyahMacdonald_Ch2_Ex12.lean:28:8: declaration uses `sorry`
+⚠ [8628/9131] Replayed Bench.medium.AtiyahMacdonald_Ch3_Ex15
+warning: Bench/medium/AtiyahMacdonald_Ch3_Ex15.lean:32:8: declaration uses `sorry`
+warning: Bench/medium/AtiyahMacdonald_Ch3_Ex15.lean:43:8: declaration uses `sorry`
+⚠ [8629/9131] Replayed Bench.medium.AtiyahMacdonald_Ch5_Ex14
+warning: Bench/medium/AtiyahMacdonald_Ch5_Ex14.lean:38:8: declaration uses `sorry`
+warning: Bench/medium/AtiyahMacdonald_Ch5_Ex14.lean:48:8: declaration uses `sorry`
+⚠ [8630/9131] Replayed Bench.medium.AtiyahMacdonald_Ch5_Ex5
+warning: Bench/medium/AtiyahMacdonald_Ch5_Ex5.lean:29:8: declaration uses `sorry`
+warning: Bench/medium/AtiyahMacdonald_Ch5_Ex5.lean:39:8: declaration uses `sorry`
+⚠ [8631/9131] Replayed Bench.medium.AtiyahMacdonald_Ch9_Ex7
+warning: Bench/medium/AtiyahMacdonald_Ch9_Ex7.lean:30:8: declaration uses `sorry`
+warning: Bench/medium/AtiyahMacdonald_Ch9_Ex7.lean:37:8: declaration uses `sorry`
+⚠ [8632/9131] Replayed Bench.medium.AtiyahMacdonald_Ch9_Ex9
+warning: Bench/medium/AtiyahMacdonald_Ch9_Ex9.lean:34:8: declaration uses `sorry`
+⚠ [8633/9131] Replayed Bench.medium.BrinonConrad_Cor_4_4_5
+warning: Bench/medium/BrinonConrad_Cor_4_4_5.lean:31:8: declaration uses `sorry`
+⚠ [8634/9131] Replayed Bench.medium.BrinonConrad_Exer_2_5_4
+warning: Bench/medium/BrinonConrad_Exer_2_5_4.lean:126:8: declaration uses `sorry`
+⚠ [8635/9131] Replayed Bench.medium.BrinonConrad_Exer_6_4_1
+warning: Bench/medium/BrinonConrad_Exer_6_4_1.lean:156:8: declaration uses `sorry`
+⚠ [8636/9131] Replayed Bench.medium.BrinonConrad_Lem_3_2_3
+warning: Bench/medium/BrinonConrad_Lem_3_2_3.lean:81:8: declaration uses `sorry`
+⚠ [8637/9131] Replayed Bench.medium.BrinonConrad_Lem_3_2_8
+warning: Bench/medium/BrinonConrad_Lem_3_2_8.lean:105:8: declaration uses `sorry`
+⚠ [8638/9131] Replayed Bench.medium.BrinonConrad_Lem_8_1_8
+warning: Bench/medium/BrinonConrad_Lem_8_1_8.lean:79:8: declaration uses `sorry`
+⚠ [8639/9131] Replayed Bench.medium.BrinonConrad_Lem_8_2_4
+warning: Bench/medium/BrinonConrad_Lem_8_2_4.lean:51:8: declaration uses `sorry`
+⚠ [8640/9131] Replayed Bench.medium.BrinonConrad_Lem_8_3_3
+warning: Bench/medium/BrinonConrad_Lem_8_3_3.lean:173:8: declaration uses `sorry`
+⚠ [8641/9131] Replayed Bench.medium.BrinonConrad_Lem_8_3_9
+warning: Bench/medium/BrinonConrad_Lem_8_3_9.lean:39:8: declaration uses `sorry`
+⚠ [8642/9131] Replayed Bench.medium.BrinonConrad_Prop_4_2_3
+warning: Bench/medium/BrinonConrad_Prop_4_2_3.lean:55:8: declaration uses `sorry`
+warning: Bench/medium/BrinonConrad_Prop_4_2_3.lean:70:8: declaration uses `sorry`
+⚠ [8643/9131] Replayed Bench.medium.BrinonConrad_Prop_4_3_1
+warning: Bench/medium/BrinonConrad_Prop_4_3_1.lean:50:8: declaration uses `sorry`
+warning: Bench/medium/BrinonConrad_Prop_4_3_1.lean:65:8: declaration uses `sorry`
+⚠ [8644/9131] Replayed Bench.medium.BrinonConrad_Prop_6_3_2
+warning: Bench/medium/BrinonConrad_Prop_6_3_2.lean:163:8: declaration uses `sorry`
+warning: Bench/medium/BrinonConrad_Prop_6_3_2.lean:198:8: declaration uses `sorry`
+⚠ [8645/9131] Replayed Bench.medium.BrinonConrad_Prop_6_3_8
+warning: Bench/medium/BrinonConrad_Prop_6_3_8.lean:174:8: declaration uses `sorry`
+⚠ [8646/9131] Replayed Bench.medium.BrinonConrad_Prop_8_1_2
+warning: Bench/medium/BrinonConrad_Prop_8_1_2.lean:74:8: declaration uses `sorry`
+⚠ [8647/9131] Replayed Bench.medium.BrinonConrad_Prop_8_1_9
+warning: Bench/medium/BrinonConrad_Prop_8_1_9.lean:90:8: declaration uses `sorry`
+⚠ [8648/9131] Replayed Bench.medium.BrinonConrad_Thm_4_3_5
+warning: Bench/medium/BrinonConrad_Thm_4_3_5.lean:52:8: declaration uses `sorry`
+⚠ [8649/9131] Replayed Bench.medium.BrinonConrad_Thm_5_2_1
+warning: Bench/medium/BrinonConrad_Thm_5_2_1.lean:188:8: declaration uses `sorry`
+warning: Bench/medium/BrinonConrad_Thm_5_2_1.lean:208:8: declaration uses `sorry`
+warning: Bench/medium/BrinonConrad_Thm_5_2_1.lean:244:8: declaration uses `sorry`
+warning: Bench/medium/BrinonConrad_Thm_5_2_1.lean:267:8: declaration uses `sorry`
+warning: Bench/medium/BrinonConrad_Thm_5_2_1.lean:295:8: declaration uses `sorry`
+warning: Bench/medium/BrinonConrad_Thm_5_2_1.lean:318:8: declaration uses `sorry`
+warning: Bench/medium/BrinonConrad_Thm_5_2_1.lean:353:8: declaration uses `sorry`
+⚠ [8650/9131] Replayed Bench.medium.Cox_P1_2
+warning: Bench/medium/Cox_P1_2.lean:24:8: declaration uses `sorry`
+⚠ [8651/9131] Replayed Bench.medium.Cox_P1_3
+warning: Bench/medium/Cox_P1_3.lean:24:8: declaration uses `sorry`
+⚠ [8652/9131] Replayed Bench.medium.Cox_P23
+warning: Bench/medium/Cox_P23.lean:95:8: declaration uses `sorry`
+warning: Bench/medium/Cox_P23.lean:95:8: The namespace 'Cox_P23' is duplicated in the declaration 'Cox_P23.Cox_P23.statement'
+
+Note: This linter can be disabled with `set_option linter.dupNamespace false`
+⚠ [8653/9131] Replayed Bench.medium.Cox_P24_L2_5
+warning: Bench/medium/Cox_P24_L2_5.lean:90:8: declaration uses `sorry`
+warning: Bench/medium/Cox_P24_L2_5.lean:90:8: The namespace 'Cox_P24_L2_5' is duplicated in the declaration 'Cox_P24_L2_5.Cox_P24_L2_5.statement'
+
+Note: This linter can be disabled with `set_option linter.dupNamespace false`
+⚠ [8654/9131] Replayed Bench.medium.Cox_P24_L2_6
+warning: Bench/medium/Cox_P24_L2_6.lean:89:8: declaration uses `sorry`
+warning: Bench/medium/Cox_P24_L2_6.lean:89:8: The namespace 'Cox_P24_L2_6' is duplicated in the declaration 'Cox_P24_L2_6.Cox_P24_L2_6.statement'
+
+Note: This linter can be disabled with `set_option linter.dupNamespace false`
+⚠ [8655/9131] Replayed Bench.medium.Cox_P25
+warning: Bench/medium/Cox_P25.lean:95:8: declaration uses `sorry`
+warning: Bench/medium/Cox_P25.lean:95:8: The namespace 'Cox_P25' is duplicated in the declaration 'Cox_P25.Cox_P25.statement'
+
+Note: This linter can be disabled with `set_option linter.dupNamespace false`
+⚠ [8656/9131] Replayed Bench.medium.Cox_P27
+warning: Bench/medium/Cox_P27.lean:114:8: declaration uses `sorry`
+warning: Bench/medium/Cox_P27.lean:114:8: The namespace 'Cox_P27' is duplicated in the declaration 'Cox_P27.Cox_P27.statement'
+
+Note: This linter can be disabled with `set_option linter.dupNamespace false`
+⚠ [8657/9131] Replayed Bench.medium.Cox_P2_3
+warning: Bench/medium/Cox_P2_3.lean:24:8: declaration uses `sorry`
+⚠ [8658/9131] Replayed Bench.medium.GTM106Arith_Ch5_P138b
+warning: Bench/medium/GTM106Arith_Ch5_P138b.lean:48:8: declaration uses `sorry`
+⚠ [8659/9131] Replayed Bench.medium.GTM106Arith_Ch8_P218
+warning: Bench/medium/GTM106Arith_Ch8_P218.lean:38:8: declaration uses `sorry`
+⚠ [8660/9131] Replayed Bench.medium.GTM106Arith_Ch8_P225
+warning: Bench/medium/GTM106Arith_Ch8_P225.lean:48:8: declaration uses `sorry`
+warning: Bench/medium/GTM106Arith_Ch8_P225.lean:65:8: declaration uses `sorry`
+⚠ [8661/9131] Replayed Bench.medium.GTM106_Ch3_Ex_3_14
+warning: Bench/medium/GTM106_Ch3_Ex_3_14.lean:69:8: declaration uses `sorry`
+⚠ [8662/9131] Replayed Bench.medium.GTM106_Ch3_Ex_3_17
+warning: Bench/medium/GTM106_Ch3_Ex_3_17.lean:53:8: declaration uses `sorry`
+⚠ [8663/9131] Replayed Bench.medium.GTM106_Ch3_Ex_3_19
+warning: Bench/medium/GTM106_Ch3_Ex_3_19.lean:48:8: declaration uses `sorry`
+warning: Bench/medium/GTM106_Ch3_Ex_3_19.lean:54:8: declaration uses `sorry`
+⚠ [8664/9131] Replayed Bench.medium.GTM106_Ch3_Prop_7_1
+warning: Bench/medium/GTM106_Ch3_Prop_7_1.lean:61:8: declaration uses `sorry`
+warning: Bench/medium/GTM106_Ch3_Prop_7_1.lean:86:8: declaration uses `sorry`
+⚠ [8665/9131] Replayed Bench.medium.GTM106_Ch3_Thm_7_4
+warning: Bench/medium/GTM106_Ch3_Thm_7_4.lean:72:8: declaration uses `sorry`
+⚠ [8666/9131] Replayed Bench.medium.Greenberg_Ex_1_6
+warning: Bench/medium/Greenberg_Ex_1_6.lean:39:8: declaration uses `sorry`
+⚠ [8667/9131] Replayed Bench.medium.Greenberg_Ex_2_8
+warning: Bench/medium/Greenberg_Ex_2_8.lean:82:8: declaration uses `sorry`
+⚠ [8668/9131] Replayed Bench.medium.Greenberg_Ex_2_9
+warning: Bench/medium/Greenberg_Ex_2_9.lean:92:8: declaration uses `sorry`
+⚠ [8669/9131] Replayed Bench.medium.Greenberg_Thm_2_4
+warning: Bench/medium/Greenberg_Thm_2_4.lean:40:8: declaration uses `sorry`
+warning: Bench/medium/Greenberg_Thm_2_4.lean:52:8: declaration uses `sorry`
+warning: Bench/medium/Greenberg_Thm_2_4.lean:63:8: declaration uses `sorry`
+⚠ [8670/9131] Replayed Bench.medium.Greenberg_Thm_2_6
+warning: Bench/medium/Greenberg_Thm_2_6.lean:104:8: declaration uses `sorry`
+⚠ [8671/9131] Replayed Bench.medium.JonesJones_Ex_10_24
+warning: Bench/medium/JonesJones_Ex_10_24.lean:37:8: declaration uses `sorry`
+⚠ [8672/9131] Replayed Bench.medium.JonesJones_Ex_10_26
+warning: Bench/medium/JonesJones_Ex_10_26.lean:45:8: declaration uses `sorry`
+warning: Bench/medium/JonesJones_Ex_10_26.lean:60:8: declaration uses `sorry`
+⚠ [8673/9131] Replayed Bench.medium.JonesJones_Ex_11_9
+warning: Bench/medium/JonesJones_Ex_11_9.lean:34:8: declaration uses `sorry`
+⚠ [8674/9131] Replayed Bench.medium.JonesJones_Ex_3_19
+warning: Bench/medium/JonesJones_Ex_3_19.lean:36:8: declaration uses `sorry`
+⚠ [8675/9131] Replayed Bench.medium.JonesJones_Ex_4_18
+warning: Bench/medium/JonesJones_Ex_4_18.lean:37:8: declaration uses `sorry`
+warning: Bench/medium/JonesJones_Ex_4_18.lean:43:8: declaration uses `sorry`
+warning: Bench/medium/JonesJones_Ex_4_18.lean:49:8: declaration uses `sorry`
+⚠ [8676/9131] Replayed Bench.medium.JonesJones_Ex_4_3
+warning: Bench/medium/JonesJones_Ex_4_3.lean:33:8: declaration uses `sorry`
+warning: Bench/medium/JonesJones_Ex_4_3.lean:40:8: declaration uses `sorry`
+⚠ [8677/9131] Replayed Bench.medium.JonesJones_Ex_5_13
+warning: Bench/medium/JonesJones_Ex_5_13.lean:36:8: declaration uses `sorry`
+⚠ [8678/9131] Replayed Bench.medium.JonesJones_Ex_6_12
+warning: Bench/medium/JonesJones_Ex_6_12.lean:30:8: declaration uses `sorry`
+⚠ [8679/9131] Replayed Bench.medium.JonesJones_Ex_6_9
+warning: Bench/medium/JonesJones_Ex_6_9.lean:30:8: declaration uses `sorry`
+⚠ [8680/9131] Replayed Bench.medium.JonesJones_Ex_7_10
+warning: Bench/medium/JonesJones_Ex_7_10.lean:32:8: declaration uses `sorry`
+⚠ [8681/9131] Replayed Bench.medium.JonesJones_Ex_8_15
+warning: Bench/medium/JonesJones_Ex_8_15.lean:31:8: declaration uses `sorry`
+⚠ [8682/9131] Replayed Bench.medium.JonesJones_Ex_9_10
+warning: Bench/medium/JonesJones_Ex_9_10.lean:34:8: declaration uses `sorry`
+⚠ [8683/9131] Replayed Bench.medium.Neukirch_ANT_II_2_Ex4
+warning: Bench/medium/Neukirch_ANT_II_2_Ex4.lean:47:8: declaration uses `sorry`
+warning: Bench/medium/Neukirch_ANT_II_2_Ex4.lean:63:8: declaration uses `sorry`
+⚠ [8684/9131] Replayed Bench.medium.Neukirch_ANT_II_2_Ex7
+warning: Bench/medium/Neukirch_ANT_II_2_Ex7.lean:28:8: declaration uses `sorry`
+⚠ [8685/9131] Replayed Bench.medium.Neukirch_ANT_II_3_4
+warning: Bench/medium/Neukirch_ANT_II_3_4.lean:42:8: declaration uses `sorry`
+⚠ [8686/9131] Replayed Bench.medium.Neukirch_ANT_II_3_Ex1
+warning: Bench/medium/Neukirch_ANT_II_3_Ex1.lean:30:8: declaration uses `sorry`
+warning: Bench/medium/Neukirch_ANT_II_3_Ex1.lean:53:8: declaration uses `sorry`
+⚠ [8687/9131] Replayed Bench.medium.Neukirch_ANT_II_4_Ex6
+warning: Bench/medium/Neukirch_ANT_II_4_Ex6.lean:38:8: declaration uses `sorry`
+⚠ [8688/9131] Replayed Bench.medium.Neukirch_ANT_IV_3_Ex2
+warning: Bench/medium/Neukirch_ANT_IV_3_Ex2.lean:67:8: declaration uses `sorry`
+⚠ [8689/9131] Replayed Bench.medium.Neukirch_ANT_IV_3_Ex3
+warning: Bench/medium/Neukirch_ANT_IV_3_Ex3.lean:72:8: declaration uses `sorry`
+warning: Bench/medium/Neukirch_ANT_IV_3_Ex3.lean:80:8: declaration uses `sorry`
+warning: Bench/medium/Neukirch_ANT_IV_3_Ex3.lean:110:8: declaration uses `sorry`
+warning: Bench/medium/Neukirch_ANT_IV_3_Ex3.lean:128:8: declaration uses `sorry`
+⚠ [8690/9131] Replayed Bench.medium.Neukirch_ANT_IV_4_Ex1
+warning: Bench/medium/Neukirch_ANT_IV_4_Ex1.lean:96:8: declaration uses `sorry`
+warning: Bench/medium/Neukirch_ANT_IV_4_Ex1.lean:110:8: declaration uses `sorry`
+warning: Bench/medium/Neukirch_ANT_IV_4_Ex1.lean:122:8: declaration uses `sorry`
+⚠ [8691/9131] Replayed Bench.medium.Neukirch_ANT_IV_4_Ex2
+warning: Bench/medium/Neukirch_ANT_IV_4_Ex2.lean:91:8: declaration uses `sorry`
+⚠ [8692/9131] Replayed Bench.medium.Neukirch_ANT_IV_4_Ex3
+warning: Bench/medium/Neukirch_ANT_IV_4_Ex3.lean:100:8: declaration uses `sorry`
+warning: Bench/medium/Neukirch_ANT_IV_4_Ex3.lean:116:8: declaration uses `sorry`
+warning: Bench/medium/Neukirch_ANT_IV_4_Ex3.lean:131:8: declaration uses `sorry`
+⚠ [8693/9131] Replayed Bench.medium.Neukirch_ANT_IV_4_Ex4
+warning: Bench/medium/Neukirch_ANT_IV_4_Ex4.lean:128:8: declaration uses `sorry`
+warning: Bench/medium/Neukirch_ANT_IV_4_Ex4.lean:150:8: declaration uses `sorry`
+warning: Bench/medium/Neukirch_ANT_IV_4_Ex4.lean:171:8: declaration uses `sorry`
+warning: Bench/medium/Neukirch_ANT_IV_4_Ex4.lean:194:8: declaration uses `sorry`
+⚠ [8694/9131] Replayed Bench.medium.Neukirch_ANT_IV_6_Ex1
+warning: Bench/medium/Neukirch_ANT_IV_6_Ex1.lean:123:8: declaration uses `sorry`
+⚠ [8695/9131] Replayed Bench.medium.Neukirch_ANT_IV_6_Ex2
+warning: Bench/medium/Neukirch_ANT_IV_6_Ex2.lean:106:8: declaration uses `sorry`
+⚠ [8696/9131] Replayed Bench.medium.Neukirch_ANT_IV_6_Ex5
+warning: Bench/medium/Neukirch_ANT_IV_6_Ex5.lean:66:8: declaration uses `sorry`
+⚠ [8697/9131] Replayed Bench.medium.Neukirch_ANT_IV_6_Ex6
+warning: Bench/medium/Neukirch_ANT_IV_6_Ex6.lean:146:8: declaration uses `sorry`
+warning: Bench/medium/Neukirch_ANT_IV_6_Ex6.lean:164:8: declaration uses `sorry`
+warning: Bench/medium/Neukirch_ANT_IV_6_Ex6.lean:194:8: declaration uses `sorry`
+⚠ [8698/9131] Replayed Bench.medium.Neukirch_ANT_I_12_11
+warning: Bench/medium/Neukirch_ANT_I_12_11.lean:113:8: declaration uses `sorry`
+⚠ [8699/9131] Replayed Bench.medium.Neukirch_ANT_I_12_9
+warning: Bench/medium/Neukirch_ANT_I_12_9.lean:75:8: declaration uses `sorry`
+⚠ [8700/9131] Replayed Bench.medium.Neukirch_ANT_VII_1_Ex1
+warning: Bench/medium/Neukirch_ANT_VII_1_Ex1.lean:38:8: declaration uses `sorry`
+⚠ [8701/9131] Replayed Bench.medium.Neukirch_ANT_VII_2_Ex1
+warning: Bench/medium/Neukirch_ANT_VII_2_Ex1.lean:74:8: declaration uses `sorry`
+⚠ [8702/9131] Replayed Bench.medium.Neukirch_ANT_VII_6_Ex2
+warning: Bench/medium/Neukirch_ANT_VII_6_Ex2.lean:53:8: declaration uses `sorry`
+⚠ [8704/9131] Replayed Bench.medium.Neukirch_ANT_VII_7_Ex2
+warning: Bench/medium/Neukirch_ANT_VII_7_Ex2.lean:25:8: declaration uses `sorry`
+⚠ [8705/9131] Replayed Bench.medium.Neukirch_ANT_VII_7_Ex4
+warning: Bench/medium/Neukirch_ANT_VII_7_Ex4.lean:30:8: declaration uses `sorry`
+⚠ [8706/9131] Replayed Bench.medium.Neukirch_ANT_VI_1_Ex12
+warning: Bench/medium/Neukirch_ANT_VI_1_Ex12.lean:33:8: declaration uses `sorry`
+⚠ [8707/9131] Replayed Bench.medium.Neukirch_ANT_VI_1_Ex3
+warning: Bench/medium/Neukirch_ANT_VI_1_Ex3.lean:49:8: declaration uses `sorry`
+⚠ [8717/9131] Replayed Bench.medium.Neukirch_ANT_VI_3_Ex2
+warning: Bench/medium/Neukirch_ANT_VI_3_Ex2.lean:53:8: declaration uses `sorry`
+⚠ [8718/9131] Replayed Bench.medium.Neukirch_ANT_V_3_Ex1
+warning: Bench/medium/Neukirch_ANT_V_3_Ex1.lean:46:8: declaration uses `sorry`
+⚠ [8719/9131] Replayed Bench.medium.Neukirch_ANT_V_3_Ex3
+warning: Bench/medium/Neukirch_ANT_V_3_Ex3.lean:39:8: declaration uses `sorry`
+⚠ [8720/9131] Replayed Bench.medium.Neukirch_ANT_V_3_Ex6
+warning: Bench/medium/Neukirch_ANT_V_3_Ex6.lean:42:8: declaration uses `sorry`
+⚠ [8721/9131] Replayed Bench.medium.Neukirch_ANT_V_4_Ex3
+warning: Bench/medium/Neukirch_ANT_V_4_Ex3.lean:48:8: declaration uses `sorry`
+⚠ [8722/9131] Replayed Bench.medium.PanPan_P437_Ex4
+warning: Bench/medium/PanPan_P437_Ex4.lean:44:8: declaration uses `sorry`
+⚠ [8723/9131] Replayed Bench.medium.Rubin_Lem_2_2
+warning: Bench/medium/Rubin_Lem_2_2.lean:180:8: declaration uses `sorry`
+⚠ [8724/9131] Replayed Bench.medium.Rubin_Lem_3_2
+warning: Bench/medium/Rubin_Lem_3_2.lean:177:8: declaration uses `sorry`
+⚠ [8725/9131] Replayed Bench.medium.Rubin_Lem_3_8
+warning: Bench/medium/Rubin_Lem_3_8.lean:181:8: declaration uses `sorry`
+⚠ [8726/9131] Replayed Bench.medium.Rubin_Lem_5_3
+warning: Bench/medium/Rubin_Lem_5_3.lean:125:8: declaration uses `sorry`
+⚠ [8727/9131] Replayed Bench.medium.Rubin_Prop_6_1
+warning: Bench/medium/Rubin_Prop_6_1.lean:117:8: declaration uses `sorry`
+⚠ [8728/9131] Replayed Bench.medium.Rubin_Prop_6_3
+warning: Bench/medium/Rubin_Prop_6_3.lean:230:8: declaration uses `sorry`
+⚠ [8729/9131] Replayed Bench.medium.SilvermanTate_Ch3_Ex_3_2
+warning: Bench/medium/SilvermanTate_Ch3_Ex_3_2.lean:75:8: declaration uses `sorry`
+warning: Bench/medium/SilvermanTate_Ch3_Ex_3_2.lean:95:8: declaration uses `sorry`
+warning: Bench/medium/SilvermanTate_Ch3_Ex_3_2.lean:105:8: declaration uses `sorry`
+warning: Bench/medium/SilvermanTate_Ch3_Ex_3_2.lean:113:8: declaration uses `sorry`
+⚠ [8730/9131] Replayed Bench.medium.SilvermanTate_Ch3_Ex_3_3
+warning: Bench/medium/SilvermanTate_Ch3_Ex_3_3.lean:73:8: declaration uses `sorry`
+warning: Bench/medium/SilvermanTate_Ch3_Ex_3_3.lean:81:8: declaration uses `sorry`
+warning: Bench/medium/SilvermanTate_Ch3_Ex_3_3.lean:87:8: declaration uses `sorry`
+warning: Bench/medium/SilvermanTate_Ch3_Ex_3_3.lean:94:8: declaration uses `sorry`
+⚠ [8731/9131] Replayed Bench.medium.SilvermanTate_Ch3_Ex_3_7a
+warning: Bench/medium/SilvermanTate_Ch3_Ex_3_7a.lean:59:8: declaration uses `sorry`
+⚠ [8732/9131] Replayed Bench.medium.SilvermanTate_Ch3_Ex_3_7b
+warning: Bench/medium/SilvermanTate_Ch3_Ex_3_7b.lean:54:8: declaration uses `sorry`
+⚠ [8733/9131] Replayed Bench.medium.SilvermanTate_Ch3_Ex_3_7c
+warning: Bench/medium/SilvermanTate_Ch3_Ex_3_7c.lean:65:8: declaration uses `sorry`
+⚠ [8734/9131] Replayed Bench.medium.SilvermanTate_Ch3_Lemma_3_1
+warning: Bench/medium/SilvermanTate_Ch3_Lemma_3_1.lean:63:8: declaration uses `sorry`
+⚠ [8735/9131] Replayed Bench.medium.SilvermanTate_Ch3_Lemma_3_2
+warning: Bench/medium/SilvermanTate_Ch3_Lemma_3_2.lean:67:8: declaration uses `sorry`
+⚠ [8736/9131] Replayed Bench.medium.SilvermanTate_Ch3_Lemma_3_3
+warning: Bench/medium/SilvermanTate_Ch3_Lemma_3_3.lean:63:8: declaration uses `sorry`
+⚠ [8737/9131] Replayed Bench.medium.SilvermanTate_Ex4_1
+warning: Bench/medium/SilvermanTate_Ex4_1.lean:33:8: declaration uses `sorry`
+warning: Bench/medium/SilvermanTate_Ex4_1.lean:40:8: declaration uses `sorry`
+warning: Bench/medium/SilvermanTate_Ex4_1.lean:51:8: declaration uses `sorry`
+⚠ [8738/9131] Replayed Bench.medium.SilvermanTate_Ex4_11
+warning: Bench/medium/SilvermanTate_Ex4_11.lean:35:8: declaration uses `sorry`
+warning: Bench/medium/SilvermanTate_Ex4_11.lean:40:8: declaration uses `sorry`
+warning: Bench/medium/SilvermanTate_Ex4_11.lean:51:8: declaration uses `sorry`
+warning: Bench/medium/SilvermanTate_Ex4_11.lean:63:8: declaration uses `sorry`
+warning: Bench/medium/SilvermanTate_Ex4_11.lean:71:8: declaration uses `sorry`
+⚠ [8739/9131] Replayed Bench.medium.SilvermanTate_Ex4_9
+warning: Bench/medium/SilvermanTate_Ex4_9.lean:39:8: declaration uses `sorry`
+warning: Bench/medium/SilvermanTate_Ex4_9.lean:44:8: declaration uses `sorry`
+warning: Bench/medium/SilvermanTate_Ex4_9.lean:55:8: declaration uses `sorry`
+warning: Bench/medium/SilvermanTate_Ex4_9.lean:62:8: declaration uses `sorry`
+⚠ [8740/9131] Replayed Bench.medium.SilvermanTate_P172_prop_5_2
+warning: Bench/medium/SilvermanTate_P172_prop_5_2.lean:27:8: declaration uses `sorry`
+⚠ [8741/9131] Replayed Bench.medium.SilvermanTate_P173_prop_5_3
+warning: Bench/medium/SilvermanTate_P173_prop_5_3.lean:31:8: declaration uses `sorry`
+⚠ [8742/9131] Replayed Bench.medium.SilvermanTate_P203_ex_5_2
+warning: Bench/medium/SilvermanTate_P203_ex_5_2.lean:28:8: declaration uses `sorry`
+⚠ [8743/9131] Replayed Bench.medium.SilvermanTate_P203_ex_5_4
+warning: Bench/medium/SilvermanTate_P203_ex_5_4.lean:32:8: declaration uses `sorry`
+⚠ [8744/9131] Replayed Bench.medium.SilvermanTate_P203_ex_5_5a
+warning: Bench/medium/SilvermanTate_P203_ex_5_5a.lean:27:8: declaration uses `sorry`
+⚠ [8745/9131] Replayed Bench.medium.SilvermanTate_P204_ex_5_7
+warning: Bench/medium/SilvermanTate_P204_ex_5_7.lean:27:8: declaration uses `sorry`
+warning: Bench/medium/SilvermanTate_P204_ex_5_7.lean:37:8: declaration uses `sorry`
+⚠ [8746/9131] Replayed Bench.medium.SilvermanTate_P204_ex_5_8
+warning: Bench/medium/SilvermanTate_P204_ex_5_8.lean:35:8: declaration uses `sorry`
+warning: Bench/medium/SilvermanTate_P204_ex_5_8.lean:46:8: declaration uses `sorry`
+⚠ [8747/9131] Replayed Bench.medium.SilvermanTate_P239_lemma_6_21
+warning: Bench/medium/SilvermanTate_P239_lemma_6_21.lean:33:8: declaration uses `sorry`
+⚠ [8748/9131] Replayed Bench.medium.SilvermanTate_ST_1_ex1_11
+warning: Bench/medium/SilvermanTate_ST_1_ex1_11.lean:38:8: declaration uses `sorry`
+warning: Bench/medium/SilvermanTate_ST_1_ex1_11.lean:46:8: declaration uses `sorry`
+warning: Bench/medium/SilvermanTate_ST_1_ex1_11.lean:55:8: declaration uses `sorry`
+warning: Bench/medium/SilvermanTate_ST_1_ex1_11.lean:64:8: declaration uses `sorry`
+warning: Bench/medium/SilvermanTate_ST_1_ex1_11.lean:74:8: declaration uses `sorry`
+warning: Bench/medium/SilvermanTate_ST_1_ex1_11.lean:90:8: declaration uses `sorry`
+⚠ [8749/9131] Replayed Bench.medium.SilvermanTate_ST_1_ex1_9b
+warning: Bench/medium/SilvermanTate_ST_1_ex1_9b.lean:63:8: declaration uses `sorry`
+warning: Bench/medium/SilvermanTate_ST_1_ex1_9b.lean:70:8: declaration uses `sorry`
+⚠ [8750/9131] Replayed Bench.medium.SilvermanTate_ST_2_1_OrderTwoThree
+warning: Bench/medium/SilvermanTate_ST_2_1_OrderTwoThree.lean:60:8: declaration uses `sorry`
+warning: Bench/medium/SilvermanTate_ST_2_1_OrderTwoThree.lean:67:8: declaration uses `sorry`
+warning: Bench/medium/SilvermanTate_ST_2_1_OrderTwoThree.lean:74:8: declaration uses `sorry`
+warning: Bench/medium/SilvermanTate_ST_2_1_OrderTwoThree.lean:81:8: declaration uses `sorry`
+⚠ [8751/9131] Replayed Bench.medium.SilvermanTate_ST_2_2_Lemma
+warning: Bench/medium/SilvermanTate_ST_2_2_Lemma.lean:46:8: declaration uses `sorry`
+⚠ [8752/9131] Replayed Bench.medium.SilvermanTate_ST_2_3_PadicFiltration
+warning: Bench/medium/SilvermanTate_ST_2_3_PadicFiltration.lean:70:8: declaration uses `sorry`
+warning: Bench/medium/SilvermanTate_ST_2_3_PadicFiltration.lean:77:8: declaration uses `sorry`
+warning: Bench/medium/SilvermanTate_ST_2_3_PadicFiltration.lean:87:8: declaration uses `sorry`
+⚠ [8753/9131] Replayed Bench.medium.SilvermanTate_ST_2_ex2_1
+warning: Bench/medium/SilvermanTate_ST_2_ex2_1.lean:27:8: declaration uses `sorry`
+warning: Bench/medium/SilvermanTate_ST_2_ex2_1.lean:38:8: declaration uses `sorry`
+warning: Bench/medium/SilvermanTate_ST_2_ex2_1.lean:47:8: declaration uses `sorry`
+⚠ [8754/9131] Replayed Bench.medium.SilvermanTate_ST_2_ex2_11
+warning: Bench/medium/SilvermanTate_ST_2_ex2_11.lean:46:8: declaration uses `sorry`
+warning: Bench/medium/SilvermanTate_ST_2_ex2_11.lean:57:8: declaration uses `sorry`
+⚠ [8755/9131] Replayed Bench.medium.SilvermanTate_ST_2_ex2_4b
+warning: Bench/medium/SilvermanTate_ST_2_ex2_4b.lean:32:8: declaration uses `sorry`
+⚠ [8756/9131] Replayed Bench.medium.SilvermanTate_ST_2_ex2_4d
+warning: Bench/medium/SilvermanTate_ST_2_ex2_4d.lean:31:8: declaration uses `sorry`
+⚠ [8757/9131] Replayed Bench.hard.AlgNTex_6_5_14
+warning: Bench/hard/AlgNTex_6_5_14.lean:27:8: declaration uses `sorry`
+⚠ [8758/9131] Replayed Bench.hard.Apostol_Ch10_Ex13
+warning: Bench/hard/Apostol_Ch10_Ex13.lean:46:8: declaration uses `sorry`
+⚠ [8759/9131] Replayed Bench.hard.Apostol_Ch12_Ex2
+warning: Bench/hard/Apostol_Ch12_Ex2.lean:38:8: declaration uses `sorry`
+⚠ [8760/9131] Replayed Bench.hard.Apostol_Ch12_Ex22
+warning: Bench/hard/Apostol_Ch12_Ex22.lean:33:8: declaration uses `sorry`
+warning: Bench/hard/Apostol_Ch12_Ex22.lean:51:8: declaration uses `sorry`
+warning: Bench/hard/Apostol_Ch12_Ex22.lean:67:8: declaration uses `sorry`
+⚠ [8761/9131] Replayed Bench.hard.Apostol_Ch13_Ex6
+warning: Bench/hard/Apostol_Ch13_Ex6.lean:39:8: declaration uses `sorry`
+⚠ [8762/9131] Replayed Bench.hard.Apostol_Ch13_Ex7
+warning: Bench/hard/Apostol_Ch13_Ex7.lean:38:8: declaration uses `sorry`
+⚠ [8763/9131] Replayed Bench.hard.Apostol_Ch13_Ex8
+warning: Bench/hard/Apostol_Ch13_Ex8.lean:40:8: declaration uses `sorry`
+⚠ [8764/9131] Replayed Bench.hard.Apostol_Ch14_Ex13
+warning: Bench/hard/Apostol_Ch14_Ex13.lean:39:8: declaration uses `sorry`
+warning: Bench/hard/Apostol_Ch14_Ex13.lean:62:8: declaration uses `sorry`
+warning: Bench/hard/Apostol_Ch14_Ex13.lean:93:8: declaration uses `sorry`
+⚠ [8765/9131] Replayed Bench.hard.Apostol_Ch14_Ex15
+warning: Bench/hard/Apostol_Ch14_Ex15.lean:43:8: declaration uses `sorry`
+warning: Bench/hard/Apostol_Ch14_Ex15.lean:63:8: declaration uses `sorry`
+⚠ [8766/9131] Replayed Bench.hard.Apostol_Ch14_Ex7
+warning: Bench/hard/Apostol_Ch14_Ex7.lean:36:8: declaration uses `sorry`
+warning: Bench/hard/Apostol_Ch14_Ex7.lean:53:8: declaration uses `sorry`
+⚠ [8767/9131] Replayed Bench.hard.Apostol_Ch4_Ex15
+warning: Bench/hard/Apostol_Ch4_Ex15.lean:29:8: declaration uses `sorry`
+⚠ [8768/9131] Replayed Bench.hard.Apostol_Ch4_Ex16
+warning: Bench/hard/Apostol_Ch4_Ex16.lean:27:8: declaration uses `sorry`
+warning: Bench/hard/Apostol_Ch4_Ex16.lean:38:8: declaration uses `sorry`
+⚠ [8769/9131] Replayed Bench.hard.Apostol_Ch4_Ex27
+warning: Bench/hard/Apostol_Ch4_Ex27.lean:38:8: declaration uses `sorry`
+warning: Bench/hard/Apostol_Ch4_Ex27.lean:57:8: declaration uses `sorry`
+⚠ [8770/9131] Replayed Bench.hard.Apostol_Ch4_Ex28
+warning: Bench/hard/Apostol_Ch4_Ex28.lean:40:8: declaration uses `sorry`
+⚠ [8771/9131] Replayed Bench.hard.Apostol_Ch4_Ex29
+warning: Bench/hard/Apostol_Ch4_Ex29.lean:38:8: declaration uses `sorry`
+⚠ [8772/9131] Replayed Bench.hard.Apostol_Ch4_Ex30
+warning: Bench/hard/Apostol_Ch4_Ex30.lean:37:8: declaration uses `sorry`
+⚠ [8773/9131] Replayed Bench.hard.Apostol_Ch7_Ex6
+warning: Bench/hard/Apostol_Ch7_Ex6.lean:36:8: declaration uses `sorry`
+⚠ [8774/9131] Replayed Bench.hard.Apostol_Ch7_Ex7
+warning: Bench/hard/Apostol_Ch7_Ex7.lean:31:8: declaration uses `sorry`
+⚠ [8775/9131] Replayed Bench.hard.AtiyahMacdonald_Ch10_Ex3
+warning: Bench/hard/AtiyahMacdonald_Ch10_Ex3.lean:35:8: declaration uses `sorry`
+warning: Bench/hard/AtiyahMacdonald_Ch10_Ex3.lean:50:8: declaration uses `sorry`
+⚠ [8776/9131] Replayed Bench.hard.AtiyahMacdonald_Ch10_Ex6
+warning: Bench/hard/AtiyahMacdonald_Ch10_Ex6.lean:41:8: declaration uses `sorry`
+⚠ [8777/9131] Built Bench.medium.AlgNTex_10_2_1 (9.2s)
+warning: Bench/medium/AlgNTex_10_2_1.lean:27:9: declaration uses `sorry`
+warning: Bench/medium/AlgNTex_10_2_1.lean:41:8: declaration uses `sorry`
+⚠ [8778/9131] Replayed Bench.easy.Neukirch_ANT_IV_3_Ex5
+warning: Bench/easy/Neukirch_ANT_IV_3_Ex5.lean:70:8: declaration uses `sorry`
+⚠ [8779/9131] Replayed Bench.easy.Neukirch_ANT_IV_3_Ex8
+warning: Bench/easy/Neukirch_ANT_IV_3_Ex8.lean:98:8: declaration uses `sorry`
+⚠ [8780/9131] Replayed Bench.easy.Neukirch_ANT_IV_7_Ex1
+warning: Bench/easy/Neukirch_ANT_IV_7_Ex1.lean:57:8: declaration uses `sorry`
+⚠ [8781/9131] Replayed Bench.easy.Neukirch_ANT_IV_7_Ex2
+warning: Bench/easy/Neukirch_ANT_IV_7_Ex2.lean:53:8: declaration uses `sorry`
+⚠ [8782/9131] Replayed Bench.easy.Neukirch_ANT_IV_7_Ex3
+warning: Bench/easy/Neukirch_ANT_IV_7_Ex3.lean:101:8: declaration uses `sorry`
+⚠ [8783/9131] Replayed Bench.easy.Neukirch_ANT_IV_7_Ex4
+warning: Bench/easy/Neukirch_ANT_IV_7_Ex4.lean:89:8: declaration uses `sorry`
+⚠ [8784/9131] Replayed Bench.easy.Neukirch_ANT_IV_7_Ex5
+warning: Bench/easy/Neukirch_ANT_IV_7_Ex5.lean:126:8: declaration uses `sorry`
+⚠ [8785/9131] Replayed Bench.easy.Neukirch_ANT_I_9_3
+warning: Bench/easy/Neukirch_ANT_I_9_3.lean:90:8: declaration uses `sorry`
+warning: Bench/easy/Neukirch_ANT_I_9_3.lean:96:8: declaration uses `sorry`
+warning: Bench/easy/Neukirch_ANT_I_9_3.lean:103:8: declaration uses `sorry`
+warning: Bench/easy/Neukirch_ANT_I_9_3.lean:109:8: declaration uses `sorry`
+⚠ [8786/9131] Replayed Bench.easy.Neukirch_ANT_I_9_Ex3
+warning: Bench/easy/Neukirch_ANT_I_9_Ex3.lean:39:8: declaration uses `sorry`
+⚠ [8787/9131] Replayed Bench.easy.Neukirch_ANT_I_9_Ex4
+warning: Bench/easy/Neukirch_ANT_I_9_Ex4.lean:40:8: declaration uses `sorry`
+⚠ [8788/9131] Replayed Bench.easy.Neukirch_ANT_I_9_Ex4_Hint
+warning: Bench/easy/Neukirch_ANT_I_9_Ex4_Hint.lean:80:8: declaration uses `sorry`
+⚠ [8789/9131] Replayed Bench.easy.Neukirch_ANT_VII_1_Ex3
+warning: Bench/easy/Neukirch_ANT_VII_1_Ex3.lean:29:8: declaration uses `sorry`
+⚠ [8790/9131] Replayed Bench.easy.SilvermanTate_Ch3_Ex_3_1a
+warning: Bench/easy/SilvermanTate_Ch3_Ex_3_1a.lean:43:8: declaration uses `sorry`
+⚠ [8791/9131] Replayed Bench.hard.AlgNTex_10_5_3
+warning: Bench/hard/AlgNTex_10_5_3.lean:22:8: declaration uses `sorry`
+⚠ [8792/9131] Replayed Bench.hard.AlgNTex_4_5_2
+warning: Bench/hard/AlgNTex_4_5_2.lean:21:8: declaration uses `sorry`
+⚠ [8793/9131] Replayed Bench.hard.AlgNTex_4_5_24
+warning: Bench/hard/AlgNTex_4_5_24.lean:38:8: declaration uses `sorry`
+⚠ [8794/9131] Replayed Bench.hard.Apostol_Ch12_Ex21
+warning: Bench/hard/Apostol_Ch12_Ex21.lean:42:8: declaration uses `sorry`
+⚠ [8795/9131] Built Bench.medium.Greenberg_Ex_1_8 (10s)
+warning: Bench/medium/Greenberg_Ex_1_8.lean:36:8: declaration uses `sorry`
+⚠ [8796/9131] Replayed Bench.easy.AlgNTex_7_3_2a
+warning: Bench/easy/AlgNTex_7_3_2a.lean:22:8: declaration uses `sorry`
+⚠ [8797/9131] Replayed Bench.easy.AlgNTex_8_1_13a
+warning: Bench/easy/AlgNTex_8_1_13a.lean:23:8: declaration uses `sorry`
+⚠ [8798/9131] Replayed Bench.easy.AlgNTex_8_1_1b
+warning: Bench/easy/AlgNTex_8_1_1b.lean:25:8: declaration uses `sorry`
+⚠ [8799/9131] Replayed Bench.easy.AlgNTex_8_3_6
+warning: Bench/easy/AlgNTex_8_3_6.lean:24:8: declaration uses `sorry`
+⚠ [8800/9131] Replayed Bench.easy.AlgNTex_9_3_1
+warning: Bench/easy/AlgNTex_9_3_1.lean:20:8: declaration uses `sorry`
+⚠ [8801/9131] Replayed Bench.easy.Apostol_Ch3_Ex25
+warning: Bench/easy/Apostol_Ch3_Ex25.lean:29:8: declaration uses `sorry`
+⚠ [8802/9131] Replayed Bench.easy.AtiyahMacdonald_Ch2_Ex10
+warning: Bench/easy/AtiyahMacdonald_Ch2_Ex10.lean:33:8: declaration uses `sorry`
+⚠ [8803/9131] Replayed Bench.easy.AtiyahMacdonald_Ch2_Ex5
+warning: Bench/easy/AtiyahMacdonald_Ch2_Ex5.lean:29:8: declaration uses `sorry`
+⚠ [8804/9131] Replayed Bench.easy.AtiyahMacdonald_Ch3_Ex19
+warning: Bench/easy/AtiyahMacdonald_Ch3_Ex19.lean:35:8: declaration uses `sorry`
+warning: Bench/easy/AtiyahMacdonald_Ch3_Ex19.lean:39:8: declaration uses `sorry`
+warning: Bench/easy/AtiyahMacdonald_Ch3_Ex19.lean:45:8: declaration uses `sorry`
+warning: Bench/easy/AtiyahMacdonald_Ch3_Ex19.lean:55:8: declaration uses `sorry`
+warning: Bench/easy/AtiyahMacdonald_Ch3_Ex19.lean:61:8: declaration uses `sorry`
+warning: Bench/easy/AtiyahMacdonald_Ch3_Ex19.lean:68:8: declaration uses `sorry`
+warning: Bench/easy/AtiyahMacdonald_Ch3_Ex19.lean:75:8: declaration uses `sorry`
+warning: Bench/easy/AtiyahMacdonald_Ch3_Ex19.lean:85:8: declaration uses `sorry`
+⚠ [8805/9131] Replayed Bench.easy.AtiyahMacdonald_Ch3_Ex2
+warning: Bench/easy/AtiyahMacdonald_Ch3_Ex2.lean:42:8: declaration uses `sorry`
+warning: Bench/easy/AtiyahMacdonald_Ch3_Ex2.lean:51:8: declaration uses `sorry`
+⚠ [8806/9131] Replayed Bench.easy.AtiyahMacdonald_Ch3_Ex21
+warning: Bench/easy/AtiyahMacdonald_Ch3_Ex21.lean:35:8: declaration uses `sorry`
+warning: Bench/easy/AtiyahMacdonald_Ch3_Ex21.lean:41:8: declaration uses `sorry`
+warning: Bench/easy/AtiyahMacdonald_Ch3_Ex21.lean:57:8: declaration uses `sorry`
+warning: Bench/easy/AtiyahMacdonald_Ch3_Ex21.lean:65:8: declaration uses `sorry`
+warning: Bench/easy/AtiyahMacdonald_Ch3_Ex21.lean:77:8: declaration uses `sorry`
+warning: Bench/easy/AtiyahMacdonald_Ch3_Ex21.lean:93:8: declaration uses `sorry`
+⚠ [8807/9131] Replayed Bench.easy.AtiyahMacdonald_Ch3_Ex23
+warning: Bench/easy/AtiyahMacdonald_Ch3_Ex23.lean:33:8: declaration uses `sorry`
+warning: Bench/easy/AtiyahMacdonald_Ch3_Ex23.lean:48:8: declaration uses `sorry`
+warning: Bench/easy/AtiyahMacdonald_Ch3_Ex23.lean:67:8: declaration uses `sorry`
+warning: Bench/easy/AtiyahMacdonald_Ch3_Ex23.lean:78:8: declaration uses `sorry`
+warning: Bench/easy/AtiyahMacdonald_Ch3_Ex23.lean:112:8: declaration uses `sorry`
+⚠ [8808/9131] Replayed Bench.easy.AtiyahMacdonald_Ch4_Ex2
+warning: Bench/easy/AtiyahMacdonald_Ch4_Ex2.lean:50:8: declaration uses `sorry`
+⚠ [8809/9131] Replayed Bench.easy.AtiyahMacdonald_Ch4_Ex4
+warning: Bench/easy/AtiyahMacdonald_Ch4_Ex4.lean:34:8: declaration uses `sorry`
+warning: Bench/easy/AtiyahMacdonald_Ch4_Ex4.lean:39:8: declaration uses `sorry`
+warning: Bench/easy/AtiyahMacdonald_Ch4_Ex4.lean:43:8: declaration uses `sorry`
+⚠ [8810/9131] Replayed Bench.easy.AtiyahMacdonald_Ch4_Ex5
+warning: Bench/easy/AtiyahMacdonald_Ch4_Ex5.lean:74:8: declaration uses `sorry`
+warning: Bench/easy/AtiyahMacdonald_Ch4_Ex5.lean:79:8: declaration uses `sorry`
+warning: Bench/easy/AtiyahMacdonald_Ch4_Ex5.lean:88:8: declaration uses `sorry`
+⚠ [8811/9131] Replayed Bench.easy.AtiyahMacdonald_Ch5_Ex1
+warning: Bench/easy/AtiyahMacdonald_Ch5_Ex1.lean:32:8: declaration uses `sorry`
+⚠ [8812/9131] Replayed Bench.easy.AtiyahMacdonald_Ch5_Ex12
+warning: Bench/easy/AtiyahMacdonald_Ch5_Ex12.lean:32:8: declaration uses `sorry`
+warning: Bench/easy/AtiyahMacdonald_Ch5_Ex12.lean:59:8: declaration uses `sorry`
+⚠ [8813/9131] Replayed Bench.easy.AtiyahMacdonald_Ch5_Ex13
+warning: Bench/easy/AtiyahMacdonald_Ch5_Ex13.lean:38:8: declaration uses `sorry`
+warning: Bench/easy/AtiyahMacdonald_Ch5_Ex13.lean:45:8: declaration uses `sorry`
+⚠ [8814/9131] Replayed Bench.easy.AtiyahMacdonald_Ch5_Ex4
+warning: Bench/easy/AtiyahMacdonald_Ch5_Ex4.lean:38:8: declaration uses `sorry`
+⚠ [8815/9131] Replayed Bench.easy.AtiyahMacdonald_Ch5_Ex7
+warning: Bench/easy/AtiyahMacdonald_Ch5_Ex7.lean:30:8: declaration uses `sorry`
+⚠ [8816/9131] Replayed Bench.easy.AtiyahMacdonald_Ch6_Ex1
+warning: Bench/easy/AtiyahMacdonald_Ch6_Ex1.lean:30:8: declaration uses `sorry`
+warning: Bench/easy/AtiyahMacdonald_Ch6_Ex1.lean:37:8: declaration uses `sorry`
+⚠ [8817/9131] Replayed Bench.easy.AtiyahMacdonald_Ch6_Ex2
+warning: Bench/easy/AtiyahMacdonald_Ch6_Ex2.lean:30:8: declaration uses `sorry`
+⚠ [8818/9131] Replayed Bench.easy.AtiyahMacdonald_Ch7_Ex1
+warning: Bench/easy/AtiyahMacdonald_Ch7_Ex1.lean:30:8: declaration uses `sorry`
+warning: Bench/easy/AtiyahMacdonald_Ch7_Ex1.lean:36:8: declaration uses `sorry`
+warning: Bench/easy/AtiyahMacdonald_Ch7_Ex1.lean:43:8: declaration uses `sorry`
+⚠ [8819/9131] Replayed Bench.easy.AtiyahMacdonald_Ch7_Ex12
+warning: Bench/easy/AtiyahMacdonald_Ch7_Ex12.lean:34:8: declaration uses `sorry`
+⚠ [8820/9131] Replayed Bench.easy.AtiyahMacdonald_Ch7_Ex2
+warning: Bench/easy/AtiyahMacdonald_Ch7_Ex2.lean:30:8: declaration uses `sorry`
+⚠ [8821/9131] Replayed Bench.easy.AtiyahMacdonald_Ch9_Ex2
+warning: Bench/easy/AtiyahMacdonald_Ch9_Ex2.lean:35:8: declaration uses `sorry`
+⚠ [8822/9131] Replayed Bench.easy.AtiyahMacdonald_Ch9_Ex4
+warning: Bench/easy/AtiyahMacdonald_Ch9_Ex4.lean:31:8: declaration uses `sorry`
+⚠ [8823/9131] Replayed Bench.easy.BrinonConrad_Cor_6_3_4
+warning: Bench/easy/BrinonConrad_Cor_6_3_4.lean:138:8: declaration uses `sorry`
+⚠ [8824/9131] Replayed Bench.easy.BrinonConrad_Exer_2_5_1
+warning: Bench/easy/BrinonConrad_Exer_2_5_1.lean:105:8: declaration uses `sorry`
+⚠ [8825/9131] Replayed Bench.easy.BrinonConrad_Exer_3_4_1
+warning: Bench/easy/BrinonConrad_Exer_3_4_1.lean:60:8: declaration uses `sorry`
+warning: Bench/easy/BrinonConrad_Exer_3_4_1.lean:80:8: declaration uses `sorry`
+⚠ [8826/9131] Replayed Bench.easy.BrinonConrad_Exer_3_4_2
+warning: Bench/easy/BrinonConrad_Exer_3_4_2.lean:70:8: declaration uses `sorry`
+⚠ [8828/9131] Replayed Bench.easy.BrinonConrad_Lem_3_1_3
+warning: Bench/easy/BrinonConrad_Lem_3_1_3.lean:69:8: declaration uses `sorry`
+⚠ [8829/9131] Replayed Bench.easy.BrinonConrad_Lem_4_3_7
+warning: Bench/easy/BrinonConrad_Lem_4_3_7.lean:38:8: declaration uses `sorry`
+⚠ [8830/9131] Replayed Bench.easy.BrinonConrad_Prop_2_1_2
+warning: Bench/easy/BrinonConrad_Prop_2_1_2.lean:108:8: declaration uses `sorry`
+⚠ [8831/9131] Replayed Bench.easy.BrinonConrad_Prop_4_4_2
+warning: Bench/easy/BrinonConrad_Prop_4_4_2.lean:35:8: declaration uses `sorry`
+⚠ [8832/9131] Replayed Bench.easy.BrinonConrad_Prop_8_2_2
+warning: Bench/easy/BrinonConrad_Prop_8_2_2.lean:144:8: declaration uses `sorry`
+⚠ [8833/9131] Replayed Bench.easy.BrinonConrad_Thm_2_4_11
+warning: Bench/easy/BrinonConrad_Thm_2_4_11.lean:145:8: declaration uses `sorry`
+⚠ [8834/9131] Replayed Bench.easy.Cox_P1_1
+warning: Bench/easy/Cox_P1_1.lean:24:8: declaration uses `sorry`
+⚠ [8835/9131] Replayed Bench.easy.Greenberg_Ex_1_1
+warning: Bench/easy/Greenberg_Ex_1_1.lean:38:8: declaration uses `sorry`
+⚠ [8836/9131] Replayed Bench.easy.Greenberg_Ex_1_13
+warning: Bench/easy/Greenberg_Ex_1_13.lean:52:8: declaration uses `sorry`
+⚠ [8837/9131] Replayed Bench.easy.Greenberg_Ex_1_14
+warning: Bench/easy/Greenberg_Ex_1_14.lean:55:8: declaration uses `sorry`
+⚠ [8838/9131] Replayed Bench.easy.Greenberg_Ex_1_2
+warning: Bench/easy/Greenberg_Ex_1_2.lean:33:8: declaration uses `sorry`
+⚠ [8839/9131] Replayed Bench.easy.Greenberg_Ex_1_3
+warning: Bench/easy/Greenberg_Ex_1_3.lean:64:8: declaration uses `sorry`
+warning: Bench/easy/Greenberg_Ex_1_3.lean:97:8: declaration uses `sorry`
+⚠ [8842/9131] Replayed Bench.easy.Greenberg_Thm_2_9
+warning: Bench/easy/Greenberg_Thm_2_9.lean:98:8: declaration uses `sorry`
+⚠ [8843/9131] Replayed Bench.easy.JonesJones_Ex_10_25
+warning: Bench/easy/JonesJones_Ex_10_25.lean:31:8: declaration uses `sorry`
+⚠ [8844/9131] Replayed Bench.easy.JonesJones_Ex_11_3
+warning: Bench/easy/JonesJones_Ex_11_3.lean:37:8: declaration uses `sorry`
+⚠ [8845/9131] Replayed Bench.easy.JonesJones_Ex_11_6
+warning: Bench/easy/JonesJones_Ex_11_6.lean:34:8: declaration uses `sorry`
+warning: Bench/easy/JonesJones_Ex_11_6.lean:45:8: declaration uses `sorry`
+⚠ [8846/9131] Replayed Bench.easy.JonesJones_Ex_11_8
+warning: Bench/easy/JonesJones_Ex_11_8.lean:34:8: declaration uses `sorry`
+⚠ [8847/9131] Replayed Bench.easy.JonesJones_Ex_1_25
+warning: Bench/easy/JonesJones_Ex_1_25.lean:30:8: declaration uses `sorry`
+warning: Bench/easy/JonesJones_Ex_1_25.lean:41:8: declaration uses `sorry`
+⚠ [8848/9131] Replayed Bench.easy.JonesJones_Ex_2_20
+warning: Bench/easy/JonesJones_Ex_2_20.lean:32:8: declaration uses `sorry`
+warning: Bench/easy/JonesJones_Ex_2_20.lean:45:8: declaration uses `sorry`
+⚠ [8849/9131] Replayed Bench.easy.JonesJones_Ex_2_7
+warning: Bench/easy/JonesJones_Ex_2_7.lean:32:8: declaration uses `sorry`
+warning: Bench/easy/JonesJones_Ex_2_7.lean:39:8: declaration uses `sorry`
+⚠ [8850/9131] Replayed Bench.easy.JonesJones_Ex_2_9
+warning: Bench/easy/JonesJones_Ex_2_9.lean:35:8: declaration uses `sorry`
+⚠ [8851/9131] Replayed Bench.easy.JonesJones_Ex_3_21
+warning: Bench/easy/JonesJones_Ex_3_21.lean:48:8: declaration uses `sorry`
+⚠ [8852/9131] Replayed Bench.easy.JonesJones_Ex_4_17
+warning: Bench/easy/JonesJones_Ex_4_17.lean:38:8: declaration uses `sorry`
+warning: Bench/easy/JonesJones_Ex_4_17.lean:45:8: declaration uses `sorry`
+⚠ [8853/9131] Replayed Bench.easy.JonesJones_Ex_4_19
+warning: Bench/easy/JonesJones_Ex_4_19.lean:32:8: declaration uses `sorry`
+⚠ [8854/9131] Replayed Bench.easy.JonesJones_Ex_4_20
+warning: Bench/easy/JonesJones_Ex_4_20.lean:34:8: declaration uses `sorry`
+⚠ [8855/9131] Replayed Bench.easy.JonesJones_Ex_5_24
+warning: Bench/easy/JonesJones_Ex_5_24.lean:33:8: declaration uses `sorry`
+warning: Bench/easy/JonesJones_Ex_5_24.lean:41:8: declaration uses `sorry`
+⚠ [8856/9131] Replayed Bench.easy.JonesJones_Ex_5_8
+warning: Bench/easy/JonesJones_Ex_5_8.lean:30:8: declaration uses `sorry`
+⚠ [8857/9131] Replayed Bench.easy.JonesJones_Ex_6_2
+warning: Bench/easy/JonesJones_Ex_6_2.lean:31:8: declaration uses `sorry`
+⚠ [8858/9131] Replayed Bench.easy.JonesJones_Ex_7_11
+warning: Bench/easy/JonesJones_Ex_7_11.lean:32:8: declaration uses `sorry`
+⚠ [8859/9131] Replayed Bench.easy.JonesJones_Ex_7_19
+warning: Bench/easy/JonesJones_Ex_7_19.lean:30:8: declaration uses `sorry`
+warning: Bench/easy/JonesJones_Ex_7_19.lean:37:8: declaration uses `sorry`
+⚠ [8860/9131] Replayed Bench.easy.JonesJones_Ex_7_23
+warning: Bench/easy/JonesJones_Ex_7_23.lean:32:8: declaration uses `sorry`
+⚠ [8861/9131] Replayed Bench.easy.JonesJones_Ex_7_24
+warning: Bench/easy/JonesJones_Ex_7_24.lean:36:8: declaration uses `sorry`
+warning: Bench/easy/JonesJones_Ex_7_24.lean:42:8: declaration uses `sorry`
+⚠ [8862/9131] Replayed Bench.easy.JonesJones_Ex_7_27
+warning: Bench/easy/JonesJones_Ex_7_27.lean:30:8: declaration uses `sorry`
+warning: Bench/easy/JonesJones_Ex_7_27.lean:38:8: declaration uses `sorry`
+⚠ [8863/9131] Replayed Bench.easy.JonesJones_Ex_8_12
+warning: Bench/easy/JonesJones_Ex_8_12.lean:39:8: declaration uses `sorry`
+warning: Bench/easy/JonesJones_Ex_8_12.lean:47:8: declaration uses `sorry`
+warning: Bench/easy/JonesJones_Ex_8_12.lean:54:8: declaration uses `sorry`
+⚠ [8864/9131] Replayed Bench.easy.JonesJones_Ex_8_17
+warning: Bench/easy/JonesJones_Ex_8_17.lean:40:8: declaration uses `sorry`
+⚠ [8865/9131] Replayed Bench.easy.JonesJones_Ex_8_22
+warning: Bench/easy/JonesJones_Ex_8_22.lean:31:8: declaration uses `sorry`
+⚠ [8866/9131] Replayed Bench.easy.JonesJones_Ex_8_23
+warning: Bench/easy/JonesJones_Ex_8_23.lean:43:8: declaration uses `sorry`
+⚠ [8867/9131] Replayed Bench.easy.JonesJones_Ex_9_1
+warning: Bench/easy/JonesJones_Ex_9_1.lean:37:8: declaration uses `sorry`
+warning: Bench/easy/JonesJones_Ex_9_1.lean:45:8: declaration uses `sorry`
+⚠ [8868/9131] Replayed Bench.easy.JonesJones_Ex_9_11
+warning: Bench/easy/JonesJones_Ex_9_11.lean:35:8: declaration uses `sorry`
+⚠ [8869/9131] Replayed Bench.easy.JonesJones_Ex_9_17
+warning: Bench/easy/JonesJones_Ex_9_17.lean:32:8: declaration uses `sorry`
+warning: Bench/easy/JonesJones_Ex_9_17.lean:42:8: declaration uses `sorry`
+⚠ [8870/9131] Replayed Bench.easy.JonesJones_Ex_9_20
+warning: Bench/easy/JonesJones_Ex_9_20.lean:43:8: declaration uses `sorry`
+warning: Bench/easy/JonesJones_Ex_9_20.lean:54:8: declaration uses `sorry`
+⚠ [8871/9131] Replayed Bench.easy.Neukirch_ANT_II_5_1
+warning: Bench/easy/Neukirch_ANT_II_5_1.lean:52:8: declaration uses `sorry`
+warning: Bench/easy/Neukirch_ANT_II_5_1.lean:56:8: declaration uses `sorry`
+⚠ [8872/9131] Replayed Bench.easy.Neukirch_ANT_IV_1_Ex1
+warning: Bench/easy/Neukirch_ANT_IV_1_Ex1.lean:72:8: declaration uses `sorry`
+⚠ [8873/9131] Replayed Bench.easy.Neukirch_ANT_IV_1_Ex2
+warning: Bench/easy/Neukirch_ANT_IV_1_Ex2.lean:61:8: declaration uses `sorry`
+⚠ [8874/9131] Replayed Bench.easy.Neukirch_ANT_IV_1_Ex3
+warning: Bench/easy/Neukirch_ANT_IV_1_Ex3.lean:36:8: declaration uses `sorry`
+⚠ [8875/9131] Replayed Bench.easy.Neukirch_ANT_IV_1_Ex4
+warning: Bench/easy/Neukirch_ANT_IV_1_Ex4.lean:37:8: declaration uses `sorry`
+⚠ [8876/9131] Replayed Bench.easy.Neukirch_ANT_IV_1_Ex5
+warning: Bench/easy/Neukirch_ANT_IV_1_Ex5.lean:38:8: declaration uses `sorry`
+⚠ [8877/9131] Replayed Bench.easy.Neukirch_ANT_IV_2_Ex1
+warning: Bench/easy/Neukirch_ANT_IV_2_Ex1.lean:68:8: declaration uses `sorry`
+warning: Bench/easy/Neukirch_ANT_IV_2_Ex1.lean:76:8: declaration uses `sorry`
+warning: Bench/easy/Neukirch_ANT_IV_2_Ex1.lean:84:8: declaration uses `sorry`
+warning: Bench/easy/Neukirch_ANT_IV_2_Ex1.lean:94:8: declaration uses `sorry`
+⚠ [8878/9131] Replayed Bench.easy.Neukirch_ANT_IV_2_Ex2
+warning: Bench/easy/Neukirch_ANT_IV_2_Ex2.lean:69:8: declaration uses `sorry`
+⚠ [8879/9131] Replayed Bench.easy.Neukirch_ANT_IV_2_Ex3
+warning: Bench/easy/Neukirch_ANT_IV_2_Ex3.lean:44:8: declaration uses `sorry`
+⚠ [8880/9131] Replayed Bench.easy.Neukirch_ANT_IV_2_Ex4
+warning: Bench/easy/Neukirch_ANT_IV_2_Ex4.lean:57:8: declaration uses `sorry`
+warning: Bench/easy/Neukirch_ANT_IV_2_Ex4.lean:63:8: declaration uses `sorry`
+warning: Bench/easy/Neukirch_ANT_IV_2_Ex4.lean:69:8: declaration uses `sorry`
+warning: Bench/easy/Neukirch_ANT_IV_2_Ex4.lean:79:8: declaration uses `sorry`
+⚠ [8881/9131] Replayed Bench.easy.Neukirch_ANT_IV_2_Ex5
+warning: Bench/easy/Neukirch_ANT_IV_2_Ex5.lean:105:8: declaration uses `sorry`
+warning: Bench/easy/Neukirch_ANT_IV_2_Ex5.lean:129:8: declaration uses `sorry`
+warning: Bench/easy/Neukirch_ANT_IV_2_Ex5.lean:137:8: declaration uses `sorry`
+⚠ [8882/9131] Replayed Bench.easy.Neukirch_ANT_IV_2_Ex6
+warning: Bench/easy/Neukirch_ANT_IV_2_Ex6.lean:86:8: declaration uses `sorry`
+⚠ [8883/9131] Replayed Bench.easy.Neukirch_ANT_IV_3_Ex1
+warning: Bench/easy/Neukirch_ANT_IV_3_Ex1.lean:38:8: declaration uses `sorry`
+⚠ [8884/9131] Replayed Bench.easy.Neukirch_ANT_IV_3_Ex6
+warning: Bench/easy/Neukirch_ANT_IV_3_Ex6.lean:91:8: declaration uses `sorry`
+⚠ [8885/9131] Replayed Bench.easy.Neukirch_ANT_IV_3_Ex7
+warning: Bench/easy/Neukirch_ANT_IV_3_Ex7.lean:35:8: declaration uses `sorry`
+⚠ [8886/9131] Built Bench.medium.GTM106Arith_Ch8_P208 (10s)
+warning: Bench/medium/GTM106Arith_Ch8_P208.lean:71:8: declaration uses `sorry`
+⚠ [8888/9131] Replayed Bench.easy.AlgNTex_3_1_5
+warning: Bench/easy/AlgNTex_3_1_5.lean:21:8: declaration uses `sorry`
+⚠ [8889/9131] Replayed Bench.easy.AlgNTex_3_3_7
+warning: Bench/easy/AlgNTex_3_3_7.lean:21:8: declaration uses `sorry`
+⚠ [8890/9131] Replayed Bench.easy.AlgNTex_3_4_1
+warning: Bench/easy/AlgNTex_3_4_1.lean:21:8: declaration uses `sorry`
+⚠ [8891/9131] Replayed Bench.easy.AlgNTex_4_5_13
+warning: Bench/easy/AlgNTex_4_5_13.lean:26:8: declaration uses `sorry`
+⚠ [8892/9131] Replayed Bench.easy.AlgNTex_4_5_7
+warning: Bench/easy/AlgNTex_4_5_7.lean:24:8: declaration uses `sorry`
+⚠ [8893/9131] Replayed Bench.easy.AlgNTex_5_6_25
+warning: Bench/easy/AlgNTex_5_6_25.lean:31:8: declaration uses `sorry`
+⚠ [8894/9131] Replayed Bench.easy.AlgNTex_5_6_5
+warning: Bench/easy/AlgNTex_5_6_5.lean:24:0: declaration uses `sorry`
+warning: Bench/easy/AlgNTex_5_6_5.lean:31:6: declaration uses `sorry`
+warning: Bench/easy/AlgNTex_5_6_5.lean:37:8: declaration uses `sorry`
+⚠ [8895/9131] Built Bench.hard.SilvermanTate_Extra2 (10s)
+warning: Bench/hard/SilvermanTate_Extra2.lean:34:8: declaration uses `sorry`
+warning: Bench/hard/SilvermanTate_Extra2.lean:40:8: declaration uses `sorry`
+warning: Bench/hard/SilvermanTate_Extra2.lean:50:8: declaration uses `sorry`
+⚠ [8896/9131] Replayed Bench.easy.AlgNTex_10_5_4
+warning: Bench/easy/AlgNTex_10_5_4.lean:21:8: declaration uses `sorry`
+⚠ [8897/9131] Replayed Bench.easy.AlgNTex_1_1_16
+warning: Bench/easy/AlgNTex_1_1_16.lean:20:8: declaration uses `sorry`
+⚠ [8898/9131] Replayed Bench.easy.AlgNTex_1_1_8
+warning: Bench/easy/AlgNTex_1_1_8.lean:23:8: declaration uses `sorry`
+⚠ [8899/9131] Replayed Bench.easy.AlgNTex_1_2_5
+warning: Bench/easy/AlgNTex_1_2_5.lean:23:8: declaration uses `sorry`
+⚠ [8900/9131] Replayed Bench.easy.AlgNTex_1_4_7
+warning: Bench/easy/AlgNTex_1_4_7.lean:19:8: declaration uses `sorry`
+⚠ [8901/9131] Replayed Bench.easy.AlgNTex_2_2_5
+warning: Bench/easy/AlgNTex_2_2_5.lean:21:8: declaration uses `sorry`
+⚠ [8902/9131] Replayed Bench.easy.AlgNTex_2_3_2b
+warning: Bench/easy/AlgNTex_2_3_2b.lean:25:8: declaration uses `sorry`
+⚠ [8903/9131] Replayed Bench.easy.AlgNTex_2_5_3
+warning: Bench/easy/AlgNTex_2_5_3.lean:23:8: declaration uses `sorry`
+⚠ [8905/9131] Replayed Bench.easy.Greenberg_Ex_2_1
+warning: Bench/easy/Greenberg_Ex_2_1.lean:35:8: declaration uses `sorry`
+warning: Bench/easy/Greenberg_Ex_2_1.lean:44:8: declaration uses `sorry`
+warning: Bench/easy/Greenberg_Ex_2_1.lean:51:8: declaration uses `sorry`
+warning: Bench/easy/Greenberg_Ex_2_1.lean:56:8: declaration uses `sorry`
+⚠ [8908/9131] Replayed Common.PAdicHodge.CohenPeriodRing
+warning: Common/PAdicHodge/CohenPeriodRing.lean:82:0: automatically included section variable(s) unused in theorem `LeanNTBench.PAdicHodge.unramifiedGaloisMap_mul`:
+  [CharZero O]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero O] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Common/PAdicHodge/CohenPeriodRing.lean:90:0: automatically included section variable(s) unused in theorem `LeanNTBench.PAdicHodge.unramifiedGaloisMap_one`:
+  [CharZero O]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero O] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Common/PAdicHodge/CohenPeriodRing.lean:108:0: automatically included section variable(s) unused in theorem `LeanNTBench.PAdicHodge.periodGaloisMap_one`:
+  [Fact (Nat.Prime p)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fact (Nat.Prime p)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Common/PAdicHodge/CohenPeriodRing.lean:114:0: automatically included section variable(s) unused in theorem `LeanNTBench.PAdicHodge.periodGaloisMap_mul`:
+  [Fact (Nat.Prime p)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fact (Nat.Prime p)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Common/PAdicHodge/CohenPeriodRing.lean:141:0: automatically included section variable(s) unused in theorem `LeanNTBench.PAdicHodge.periodGaloisMap_cohenScalar`:
+  [Fact (Nat.Prime p)]
+  [CharZero O]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fact (Nat.Prime p)] [CharZero O] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Common/PAdicHodge/CohenPeriodRing.lean:149:0: automatically included section variable(s) unused in theorem `LeanNTBench.PAdicHodge.periodGaloisMap_padicScalar`:
+  [CharZero O]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero O] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [8910/9131] Replayed Common.PAdicHodge.IntegralRepresentationTensor
+warning: Common/PAdicHodge/IntegralRepresentationTensor.lean:65:12: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [8912/9131] Replayed Common.PAdicHodge.EtalePhiFreeDual
+warning: Common/PAdicHodge/EtalePhiFreeDual.lean:35:8: automatically included section variable(s) unused in theorem `LeanNTBench.PAdicHodge.basisDualSemilinearMap_apply_basis`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Common/PAdicHodge/EtalePhiFreeDual.lean:59:0: automatically included section variable(s) unused in theorem `LeanNTBench.PAdicHodge.frobeniusBasisLinear_factor`:
+  [IsNoetherianRing R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsNoetherianRing R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Common/PAdicHodge/EtalePhiFreeDual.lean:95:8: automatically included section variable(s) unused in theorem `LeanNTBench.PAdicHodge.basisDualSemilinearMap_dualBasis`:
+  [IsNoetherianRing R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsNoetherianRing R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [8914/9131] Replayed Common.PAdicHodge.PowerQuotientCoordinates
+warning: Common/PAdicHodge/PowerQuotientCoordinates.lean:30:0: automatically included section variable(s) unused in theorem `LeanNTBench.PAdicHodge.powerCoordinateGenerator_annihilated`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Common/PAdicHodge/PowerQuotientCoordinates.lean:112:8: automatically included section variable(s) unused in theorem `LeanNTBench.PAdicHodge.powerCoordinatesFrobenius_generator`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [8916/9131] Replayed Bench.hard.GTM106Arith_Ch7_P186
+warning: Bench/hard/GTM106Arith_Ch7_P186.lean:67:8: declaration uses `sorry`
+warning: Bench/hard/GTM106Arith_Ch7_P186.lean:83:8: declaration uses `sorry`
+warning: Bench/hard/GTM106Arith_Ch7_P186.lean:92:8: declaration uses `sorry`
+⚠ [8917/9131] Replayed Bench.hard.GTM106Arith_Ch7_P188
+warning: Bench/hard/GTM106Arith_Ch7_P188.lean:33:8: declaration uses `sorry`
+⚠ [8918/9131] Replayed Bench.hard.GTM106Arith_Ch7_P192
+warning: Bench/hard/GTM106Arith_Ch7_P192.lean:33:8: declaration uses `sorry`
+⚠ [8919/9131] Replayed Bench.hard.GTM106Arith_Ch7_P193
+warning: Bench/hard/GTM106Arith_Ch7_P193.lean:56:8: declaration uses `sorry`
+⚠ [8920/9131] Replayed Bench.hard.GTM106Arith_Ch7_P196
+warning: Bench/hard/GTM106Arith_Ch7_P196.lean:109:8: declaration uses `sorry`
+⚠ [8921/9131] Replayed Bench.hard.GTM106Arith_Ch7_P201
+warning: Bench/hard/GTM106Arith_Ch7_P201.lean:32:8: declaration uses `sorry`
+⚠ [8924/9131] Replayed Bench.hard.Neukirch_ANT_II_4_6
+warning: Bench/hard/Neukirch_ANT_II_4_6.lean:35:8: declaration uses `sorry`
+⚠ [8928/9131] Replayed Bench.hard.Neukirch_ANT_IV_6_Ex11
+warning: Bench/hard/Neukirch_ANT_IV_6_Ex11.lean:43:8: declaration uses `sorry`
+⚠ [8930/9131] Replayed Bench.hard.Neukirch_ANT_IV_6_Ex12
+warning: Bench/hard/Neukirch_ANT_IV_6_Ex12.lean:30:8: declaration uses `sorry`
+⚠ [8931/9131] Replayed Bench.hard.Neukirch_ANT_IV_6_Ex13
+warning: Bench/hard/Neukirch_ANT_IV_6_Ex13.lean:37:8: declaration uses `sorry`
+⚠ [8932/9131] Replayed Bench.hard.Neukirch_ANT_IV_6_Ex14
+warning: Bench/hard/Neukirch_ANT_IV_6_Ex14.lean:31:8: declaration uses `sorry`
+⚠ [8934/9131] Replayed Bench.hard.Neukirch_ANT_IV_6_Ex15
+warning: Bench/hard/Neukirch_ANT_IV_6_Ex15.lean:28:8: declaration uses `sorry`
+warning: Bench/hard/Neukirch_ANT_IV_6_Ex15.lean:42:8: declaration uses `sorry`
+⚠ [8943/9131] Replayed Bench.hard.Neukirch_ANT_VI_1_Ex6
+warning: Bench/hard/Neukirch_ANT_VI_1_Ex6.lean:58:8: declaration uses `sorry`
+⚠ [8944/9131] Replayed Bench.hard.Neukirch_ANT_VI_5_Ex2
+warning: Bench/hard/Neukirch_ANT_VI_5_Ex2.lean:31:8: declaration uses `sorry`
+⚠ [8945/9131] Replayed Bench.hard.Neukirch_ANT_VI_6_Ex1
+warning: Bench/hard/Neukirch_ANT_VI_6_Ex1.lean:31:8: declaration uses `sorry`
+⚠ [8947/9131] Replayed Bench.hard.Neukirch_ANT_VI_6_Ex2
+warning: Bench/hard/Neukirch_ANT_VI_6_Ex2.lean:30:8: declaration uses `sorry`
+⚠ [8949/9131] Replayed Common.LocalClassField.FieldUnitsHerbrand
+warning: Common/LocalClassField/FieldUnitsHerbrand.lean:33:0: automatically included section variable(s) unused in theorem `LocalClassFieldTheory.fieldUnitsHerbrandHMinusOne_card_eq_one`:
+  [TopologicalSpace L]
+  [IsNonarchimedeanLocalField L]
+  [IsGalois K L]
+  [(ValuativeRel.valuation K).HasExtension (ValuativeRel.valuation L)]
+  [IsIntegralClosure (↥(ValuativeRel.valuation L).integer) (↥(ValuativeRel.valuation K).integer) L]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [TopologicalSpace
+  L] [IsNonarchimedeanLocalField
+  L] [IsGalois K
+  L] [(ValuativeRel.valuation K).HasExtension
+  (ValuativeRel.valuation
+    L)] [IsIntegralClosure (↥(ValuativeRel.valuation L).integer) (↥(ValuativeRel.valuation K).integer) L] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [8954/9131] Replayed Bench.hard.Neukirch_ANT_V_5_Ex1
+warning: Bench/hard/Neukirch_ANT_V_5_Ex1.lean:28:8: declaration uses `sorry`
+⚠ [8956/9131] Replayed Bench.hard.PanPan_P437_Ex2
+warning: Bench/hard/PanPan_P437_Ex2.lean:61:8: declaration uses `sorry`
+warning: Bench/hard/PanPan_P437_Ex2.lean:77:8: declaration uses `sorry`
+warning: Bench/hard/PanPan_P437_Ex2.lean:91:8: declaration uses `sorry`
+warning: Bench/hard/PanPan_P437_Ex2.lean:116:8: declaration uses `sorry`
+warning: Bench/hard/PanPan_P437_Ex2.lean:121:8: declaration uses `sorry`
+⚠ [8958/9131] Replayed Bench.medium.Neukirch_ANT_IV_6_Ex3
+warning: Bench/medium/Neukirch_ANT_IV_6_Ex3.lean:270:8: declaration uses `sorry`
+⚠ [8961/9131] Built Bench.hard.AlgNTex_6_4_2 (10s)
+warning: Bench/hard/AlgNTex_6_4_2.lean:23:9: declaration uses `sorry`
+warning: Bench/hard/AlgNTex_6_4_2.lean:29:8: declaration uses `sorry`
+⚠ [8969/9131] Replayed Bench.easy.Greenberg_Ex_2_2
+warning: Bench/easy/Greenberg_Ex_2_2.lean:76:8: declaration uses `sorry`
+warning: Bench/easy/Greenberg_Ex_2_2.lean:88:8: declaration uses `sorry`
+warning: Bench/easy/Greenberg_Ex_2_2.lean:99:8: declaration uses `sorry`
+warning: Bench/easy/Greenberg_Ex_2_2.lean:112:8: declaration uses `sorry`
+⚠ [8972/9131] Replayed Common.PAdicHodge.EtaleSubalgebraUnramified
+warning: Common/PAdicHodge/EtaleSubalgebraUnramified.lean:29:0: automatically included section variable(s) unused in theorem `LeanNTBench.PAdicHodge.etaleSubalgebra_isFiniteUnramified`:
+  [CharZero O]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero O] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [8973/9131] Replayed Common.PAdicHodge.CohenFiniteCompositum
+warning: Common/PAdicHodge/CohenFiniteCompositum.lean:28:0: automatically included section variable(s) unused in theorem `LeanNTBench.PAdicHodge.cohenIntegerSubalgebra_adjoin`:
+  [CharZero O]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero O] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Common/PAdicHodge/CohenFiniteCompositum.lean:50:0: automatically included section variable(s) unused in theorem `LeanNTBench.PAdicHodge.subalgebraFractionField_sup`:
+  [IsDiscreteValuationRing O]
+  [CharZero O]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsDiscreteValuationRing O] [CharZero O] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [8974/9131] Replayed Common.PAdicHodge.FiniteCohenLift
+warning: Common/PAdicHodge/FiniteCohenLift.lean:20:8: automatically included section variable(s) unused in theorem `_private.Common.PAdicHodge.FiniteCohenLift.0.LeanNTBench.PAdicHodge.finiteCohen_torsionFree`:
+  [CharZero O]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero O] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Common/PAdicHodge/FiniteCohenLift.lean:32:0: automatically included section variable(s) unused in theorem `LeanNTBench.PAdicHodge.finiteCohen_isAdicComplete`:
+  [Fact (Nat.Prime p)]
+  [CharP E p]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fact (Nat.Prime p)] [CharP E p] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Common/PAdicHodge/FiniteCohenLift.lean:79:8: automatically included section variable(s) unused in theorem `_private.Common.PAdicHodge.FiniteCohenLift.0.LeanNTBench.PAdicHodge.finiteCohen_residueFrobenius_base`:
+  [CharP E p]
+  [CharZero O]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharP E p] [CharZero O] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [8975/9131] Replayed Common.PAdicHodge.CohenResiduePresentation
+warning: Common/PAdicHodge/CohenResiduePresentation.lean:79:0: automatically included section variable(s) unused in theorem `LeanNTBench.PAdicHodge.unramifiedFrobenius_galois`:
+  [Fact (Nat.Prime p)]
+  [CharP E p]
+  [CharZero O]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fact (Nat.Prime p)] [CharP E p] [CharZero O] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Common/PAdicHodge/CohenResiduePresentation.lean:113:0: automatically included section variable(s) unused in theorem `LeanNTBench.PAdicHodge.completedFrobenius_cohenScalar`:
+  [Fact (Nat.Prime p)]
+  [CharP E p]
+  [CharZero O]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fact (Nat.Prime p)] [CharP E p] [CharZero O] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Common/PAdicHodge/CohenResiduePresentation.lean:123:0: automatically included section variable(s) unused in theorem `LeanNTBench.PAdicHodge.completedFrobenius_padicScalar`:
+  [CharP E p]
+  [CharZero O]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharP E p] [CharZero O] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [8976/9131] Replayed Common.PAdicHodge.FiniteCohenResidue
+warning: Common/PAdicHodge/FiniteCohenResidue.lean:36:0: automatically included section variable(s) unused in theorem `LeanNTBench.PAdicHodge.finiteCohenResidue_etale`:
+  [CharZero O]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero O] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Common/PAdicHodge/FiniteCohenResidue.lean:46:0: automatically included section variable(s) unused in theorem `LeanNTBench.PAdicHodge.finiteCohenResidue_finite`:
+  [CharZero O]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero O] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [8977/9131] Replayed Common.PAdicHodge.CohenTensorInvariants
+warning: Common/PAdicHodge/CohenTensorInvariants.lean:48:0: automatically included section variable(s) unused in theorem `LeanNTBench.PAdicHodge.representationTensorAction_smul`:
+  [CharP E p]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharP E p] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [8978/9131] Replayed Common.PAdicHodge.CohenPadicScalars
+warning: Common/PAdicHodge/CohenPadicScalars.lean:20:0: automatically included section variable(s) unused in theorem `LeanNTBench.PAdicHodge.cohenPadicScalar_period`:
+  [CharP E p]
+  [CharZero O]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharP E p] [CharZero O] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [8981/9131] Replayed Common.PAdicHodge.CyclicSemilinearDual
+warning: Common/PAdicHodge/CyclicSemilinearDual.lean:21:0: automatically included section variable(s) unused in theorem `LeanNTBench.PAdicHodge.cyclicSemilinearMatrix_factor`:
+  [IsNoetherianRing R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsNoetherianRing R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Common/PAdicHodge/CyclicSemilinearDual.lean:68:8: automatically included section variable(s) unused in theorem `LeanNTBench.PAdicHodge.cyclicCoordinateDual_generator`:
+  [IsNoetherianRing R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsNoetherianRing R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Common/PAdicHodge/CyclicSemilinearDual.lean:116:8: automatically included section variable(s) unused in theorem `LeanNTBench.PAdicHodge.cyclicDualGenerator_value`:
+  [IsNoetherianRing R]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsNoetherianRing R] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [8982/9131] Replayed Common.PAdicHodge.CohenFractionFrobenius
+warning: Common/PAdicHodge/CohenFractionFrobenius.lean:14:0: automatically included section variable(s) unused in theorem `LeanNTBench.PAdicHodge.cohenFrobenius_injective`:
+  [CharP E p]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharP E p] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [8988/9131] Replayed Bench.hard.GTM106_Ch3_Ex_3_15
+warning: Bench/hard/GTM106_Ch3_Ex_3_15.lean:33:8: declaration uses `sorry`
+warning: Bench/hard/GTM106_Ch3_Ex_3_15.lean:66:8: declaration uses `sorry`
+⚠ [8990/9131] Replayed Bench.hard.GTM106_Ch3_Ex_3_8
+warning: Bench/hard/GTM106_Ch3_Ex_3_8.lean:32:8: declaration uses `sorry`
+warning: Bench/hard/GTM106_Ch3_Ex_3_8.lean:43:8: declaration uses `sorry`
+⚠ [8994/9131] Replayed Bench.hard.GTM106_Ch3_Thm_4_8
+warning: Bench/hard/GTM106_Ch3_Thm_4_8.lean:25:8: declaration uses `sorry`
+⚠ [8995/9131] Replayed Bench.hard.Neukirch_ANT_IV_5_Ex2
+warning: Bench/hard/Neukirch_ANT_IV_5_Ex2.lean:35:8: declaration uses `sorry`
+⚠ [8996/9131] Replayed Bench.hard.Neukirch_ANT_IV_6_Ex16
+warning: Bench/hard/Neukirch_ANT_IV_6_Ex16.lean:30:8: declaration uses `sorry`
+⚠ [8997/9131] Replayed Bench.hard.Neukirch_ANT_IV_6_Ex18
+warning: Bench/hard/Neukirch_ANT_IV_6_Ex18.lean:29:8: declaration uses `sorry`
+⚠ [8998/9131] Replayed Bench.hard.Neukirch_ANT_IV_6_Ex19
+warning: Bench/hard/Neukirch_ANT_IV_6_Ex19.lean:38:8: declaration uses `sorry`
+⚠ [9001/9131] Replayed Common.ClassField.OrbitAbelianizationConj
+warning: Common/ClassField/OrbitAbelianizationConj.lean:32:0: automatically included section variable(s) unused in theorem `LeanNTBench.ClassField.Sec6B.IV_6_ex20.pointConjEquiv_apply_mk`:
+  [CompactSpace G]
+  [TotallyDisconnectedSpace G]
+  [T2Space G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompactSpace G] [TotallyDisconnectedSpace G] [T2Space G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9005/9131] Replayed Common.ClassField.OrbitPointProjection
+warning: Common/ClassField/OrbitPointProjection.lean:21:0: automatically included section variable(s) unused in theorem `LeanNTBench.ClassField.Sec6B.IV_6_ex20.orbitPointProjection_connected`:
+  [CompactSpace G]
+  [TotallyDisconnectedSpace G]
+  [T2Space G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompactSpace G] [TotallyDisconnectedSpace G] [T2Space G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Common/ClassField/OrbitPointProjection.lean:27:0: automatically included section variable(s) unused in theorem `LeanNTBench.ClassField.Sec6B.IV_6_ex20.orbitPointProjection_ext`:
+  [CompactSpace G]
+  [TotallyDisconnectedSpace G]
+  [T2Space G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompactSpace G] [TotallyDisconnectedSpace G] [T2Space G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9014/9131] Replayed Bench.hard.Neukirch_ANT_V_5_Ex4
+warning: Bench/hard/Neukirch_ANT_V_5_Ex4.lean:29:8: declaration uses `sorry`
+⚠ [9015/9131] Built Bench.medium.BrinonConrad_Exer_4_5_1 (10s)
+warning: Bench/medium/BrinonConrad_Exer_4_5_1.lean:55:8: declaration uses `sorry`
+⚠ [9018/9131] Replayed Bench.medium.Neukirch_ANT_VI_2_Ex2
+warning: Bench/medium/Neukirch_ANT_VI_2_Ex2.lean:35:8: declaration uses `sorry`
+⚠ [9019/9131] Replayed Bench.medium.Neukirch_ANT_VI_2_Ex3
+warning: Bench/medium/Neukirch_ANT_VI_2_Ex3.lean:30:8: declaration uses `sorry`
+⚠ [9022/9131] Replayed Common.PAdicHodge.GeneralCohenAction
+warning: Common/PAdicHodge/GeneralCohenAction.lean:17:0: automatically included section variable(s) unused in theorem `LeanNTBench.PAdicHodge.GeneralBase.deRhamReduction_galois`:
+  [IsDiscreteValuationRing ↥(baseIntegers K)]
+  [CharP (IsLocalRing.ResidueField ↥(baseIntegers K)) p]
+  [PerfectRing (IsLocalRing.ResidueField ↥(baseIntegers K)) p]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsDiscreteValuationRing
+  ↥(baseIntegers
+      K)] [CharP (IsLocalRing.ResidueField ↥(baseIntegers K))
+  p] [PerfectRing (IsLocalRing.ResidueField ↥(baseIntegers K)) p] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9023/9131] Replayed Common.PAdicHodge.GeneralDeRhamAction
+warning: Common/PAdicHodge/GeneralDeRhamAction.lean:17:0: automatically included section variable(s) unused in theorem `LeanNTBench.PAdicHodge.GeneralBase.deRhamGaloisHom_algebraMap`:
+  [IsDiscreteValuationRing ↥(baseIntegers K)]
+  [CharP (IsLocalRing.ResidueField ↥(baseIntegers K)) p]
+  [PerfectRing (IsLocalRing.ResidueField ↥(baseIntegers K)) p]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsDiscreteValuationRing
+  ↥(baseIntegers
+      K)] [CharP (IsLocalRing.ResidueField ↥(baseIntegers K))
+  p] [PerfectRing (IsLocalRing.ResidueField ↥(baseIntegers K)) p] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9025/9131] Replayed Bench.easy.Greenberg_Ex_2_4
+warning: Bench/easy/Greenberg_Ex_2_4.lean:29:8: declaration uses `sorry`
+⚠ [9027/9131] Replayed Bench.easy.Greenberg_Ex_2_5
+warning: Bench/easy/Greenberg_Ex_2_5.lean:32:8: declaration uses `sorry`
+⚠ [9028/9131] Replayed Common.PAdicHodge.CohenIntegerUnion
+warning: Common/PAdicHodge/CohenIntegerUnion.lean:20:0: automatically included section variable(s) unused in theorem `LeanNTBench.PAdicHodge.finiteUnramified_le_maximal`:
+  [CharZero O]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero O] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Common/PAdicHodge/CohenIntegerUnion.lean:24:0: automatically included section variable(s) unused in theorem `LeanNTBench.PAdicHodge.mem_cohenIntegerSubalgebra_iff`:
+  [IsDiscreteValuationRing O]
+  [CharZero O]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsDiscreteValuationRing O] [CharZero O] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9032/9131] Replayed Common.PAdicHodge.CohenTensorMaps
+warning: Common/PAdicHodge/CohenTensorMaps.lean:25:0: automatically included section variable(s) unused in theorem `LeanNTBench.PAdicHodge.representationTensorMap_galois`:
+  [CharP E p]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharP E p] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Common/PAdicHodge/CohenTensorMaps.lean:82:0: automatically included section variable(s) unused in theorem `LeanNTBench.PAdicHodge.phiModuleTensorAction_smul`:
+  [CharP E p]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharP E p] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9034/9131] Replayed Common.PAdicHodge.CohenInvariantAction
+warning: Common/PAdicHodge/CohenInvariantAction.lean:16:0: automatically included section variable(s) unused in theorem `LeanNTBench.PAdicHodge.residueGaloisCohenLinear_one`:
+  [CharP E p]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharP E p] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Common/PAdicHodge/CohenInvariantAction.lean:24:0: automatically included section variable(s) unused in theorem `LeanNTBench.PAdicHodge.residueGaloisCohenLinear_mul`:
+  [CharP E p]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharP E p] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9038/9131] Replayed Common.PAdicHodge.CohenTensorUnit
+warning: Common/PAdicHodge/CohenTensorUnit.lean:37:4: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [9040/9131] Replayed Bench.hard.GTM106_Ch3_Cor_4_9
+warning: Bench/hard/GTM106_Ch3_Cor_4_9.lean:27:8: declaration uses `sorry`
+⚠ [9047/9131] Replayed Bench.hard.GTM106_Ch3_Thm_4_10
+warning: Bench/hard/GTM106_Ch3_Thm_4_10.lean:52:8: declaration uses `sorry`
+warning: Bench/hard/GTM106_Ch3_Thm_4_10.lean:66:8: declaration uses `sorry`
+warning: Bench/hard/GTM106_Ch3_Thm_4_10.lean:81:8: declaration uses `sorry`
+⚠ [9049/9131] Replayed Bench.hard.Greenberg_Ex_2_3
+warning: Bench/hard/Greenberg_Ex_2_3.lean:32:8: declaration uses `sorry`
+⚠ [9062/9131] Built Bench.hard.Neukirch_ANT_VII_6_Ex5 (10s)
+warning: Bench/hard/Neukirch_ANT_VII_6_Ex5.lean:184:8: declaration uses `sorry`
+⚠ [9064/9131] Built Bench.hard.AlgNTex_8_3_17 (11s)
+warning: Bench/hard/AlgNTex_8_3_17.lean:23:0: declaration uses `sorry`
+warning: Bench/hard/AlgNTex_8_3_17.lean:28:8: declaration uses `sorry`
+⚠ [9065/9131] Replayed Bench.hard.BrinonConrad_Prop_6_3_7
+warning: Bench/hard/BrinonConrad_Prop_6_3_7.lean:39:8: declaration uses `sorry`
+⚠ [9067/9131] Replayed Common.PAdicHodge.CohenFiniteResidueEmbedding
+warning: Common/PAdicHodge/CohenFiniteResidueEmbedding.lean:39:0: automatically included section variable(s) unused in theorem `LeanNTBench.PAdicHodge.finiteCohenResidueToUnion_injective`:
+  [CharP E p]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharP E p] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Common/PAdicHodge/CohenFiniteResidueEmbedding.lean:62:0: automatically included section variable(s) unused in theorem `LeanNTBench.PAdicHodge.exists_finiteCohenResidueToUnion`:
+  [Fact (Nat.Prime p)]
+  [CharP E p]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fact (Nat.Prime p)] [CharP E p] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9072/9131] Replayed Bench.hard.GTM106_Ch3_Prop_8_1
+warning: Bench/hard/GTM106_Ch3_Prop_8_1.lean:68:8: declaration uses `sorry`
+warning: Bench/hard/GTM106_Ch3_Prop_8_1.lean:90:8: declaration uses `sorry`
+warning: Bench/hard/GTM106_Ch3_Prop_8_1.lean:102:8: declaration uses `sorry`
+⚠ [9074/9131] Replayed Common.ClassField.ConnectedMackeyFibers
+warning: Common/ClassField/ConnectedMackeyFibers.lean:14:0: automatically included section variable(s) unused in theorem `LeanNTBench.ClassField.Sec6B.IV_6_ex20.cartesianSq_swap`:
+  [IsTopologicalGroup G]
+  [CompactSpace G]
+  [TotallyDisconnectedSpace G]
+  [T2Space G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsTopologicalGroup G] [CompactSpace G] [TotallyDisconnectedSpace G] [T2Space G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Common/ClassField/ConnectedMackeyFibers.lean:164:0: automatically included section variable(s) unused in theorem `LeanNTBench.ClassField.Sec6B.IV_6_ex20.connectedFiberCosetEquiv_apply_out`:
+  [IsTopologicalGroup G]
+  [CompactSpace G]
+  [TotallyDisconnectedSpace G]
+  [T2Space G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsTopologicalGroup G] [CompactSpace G] [TotallyDisconnectedSpace G] [T2Space G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9076/9131] Replayed Common.ClassField.InjectionMackey
+warning: Common/ClassField/InjectionMackey.lean:12:0: automatically included section variable(s) unused in theorem `LeanNTBench.ClassField.Sec6B.IV_6_ex20.orbitIndexMap_ne_of_not_mem_range`:
+  [IsTopologicalGroup G]
+  [CompactSpace G]
+  [TotallyDisconnectedSpace G]
+  [T2Space G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsTopologicalGroup G] [CompactSpace G] [TotallyDisconnectedSpace G] [T2Space G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Common/ClassField/InjectionMackey.lean:23:0: automatically included section variable(s) unused in theorem `LeanNTBench.ClassField.Sec6B.IV_6_ex20.cartesian_horizontal_injective`:
+  [IsTopologicalGroup G]
+  [CompactSpace G]
+  [TotallyDisconnectedSpace G]
+  [T2Space G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsTopologicalGroup G] [CompactSpace G] [TotallyDisconnectedSpace G] [T2Space G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9078/9131] Replayed Common.ClassField.OrbitPushPointFormula
+warning: Common/ClassField/OrbitPushPointFormula.lean:12:0: automatically included section variable(s) unused in theorem `LeanNTBench.ClassField.Sec6B.IV_6_ex20.pointConjEquiv_cast`:
+  [CompactSpace G]
+  [TotallyDisconnectedSpace G]
+  [T2Space G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompactSpace G] [TotallyDisconnectedSpace G] [T2Space G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9087/9131] Replayed Bench.hard.Neukirch_ANT_IV_6_Ex4
+warning: Bench/hard/Neukirch_ANT_IV_6_Ex4.lean:67:8: declaration uses `sorry`
+warning: Bench/hard/Neukirch_ANT_IV_6_Ex4.lean:122:8: declaration uses `sorry`
+warning: Bench/hard/Neukirch_ANT_IV_6_Ex4.lean:159:8: declaration uses `sorry`
+⚠ [9092/9131] Replayed Bench.hard.BrinonConrad_Thm_3_2_5
+warning: Bench/hard/BrinonConrad_Thm_3_2_5.lean:411:8: declaration uses `sorry`
+⚠ [9093/9131] Replayed Common.ClassField.ConnectedMackeyProduct
+warning: Common/ClassField/ConnectedMackeyProduct.lean:67:0: automatically included section variable(s) unused in theorem `LeanNTBench.ClassField.Sec6B.IV_6_ex20.orbitPointProjection_mk_transport`:
+  [CompactSpace G]
+  [TotallyDisconnectedSpace G]
+  [T2Space G]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompactSpace G] [TotallyDisconnectedSpace G] [T2Space G] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [9098/9131] Replayed Bench.hard.Neukirch_ANT_IV_6_Ex20
+warning: Bench/hard/Neukirch_ANT_IV_6_Ex20.lean:71:8: declaration uses `sorry`
+⚠ [9106/9131] Replayed Bench.hard.Neukirch_ANT_V_1_Ex3
+warning: Bench/hard/Neukirch_ANT_V_1_Ex3.lean:36:8: declaration uses `sorry`
+⚠ [9108/9131] Replayed Bench.hard.Neukirch_ANT_V_3_Ex5
+warning: Bench/hard/Neukirch_ANT_V_3_Ex5.lean:35:8: declaration uses `sorry`
+⚠ [9110/9131] Replayed Bench.hard.Neukirch_ANT_V_3_Ex7
+warning: Bench/hard/Neukirch_ANT_V_3_Ex7.lean:36:8: declaration uses `sorry`
+⚠ [9111/9131] Built Bench.hard.PanPan_P240_Ex2 (11s)
+warning: Bench/hard/PanPan_P240_Ex2.lean:41:8: declaration uses `sorry`
+warning: Bench/hard/PanPan_P240_Ex2.lean:56:8: declaration uses `sorry`
+warning: Bench/hard/PanPan_P240_Ex2.lean:67:8: declaration uses `sorry`
+warning: Bench/hard/PanPan_P240_Ex2.lean:78:8: declaration uses `sorry`
+⚠ [9114/9131] Built Bench.hard.BrinonConrad_Exer_4_5_3 (11s)
+warning: Bench/hard/BrinonConrad_Exer_4_5_3.lean:64:8: declaration uses `sorry`
+⚠ [9115/9131] Built Bench.hard.BrinonConrad_Exer_8_4_1 (11s)
+warning: Bench/hard/BrinonConrad_Exer_8_4_1.lean:124:8: declaration uses `sorry`
+warning: Bench/hard/BrinonConrad_Exer_8_4_1.lean:216:8: declaration uses `sorry`
+⚠ [9116/9131] Built Bench.medium.AlgNTex_8_1_1a (11s)
+warning: Bench/medium/AlgNTex_8_1_1a.lean:23:0: declaration uses `sorry`
+warning: Bench/medium/AlgNTex_8_1_1a.lean:36:8: declaration uses `sorry`
+⚠ [9117/9131] Built Bench.medium.GTM106_Ch3_Thm_9_3 (11s)
+warning: Bench/medium/GTM106_Ch3_Thm_9_3.lean:71:8: declaration uses `sorry`
+⚠ [9118/9131] Built Bench.medium.Greenberg_Ex_1_7 (11s)
+warning: Bench/medium/Greenberg_Ex_1_7.lean:48:8: declaration uses `sorry`
+⚠ [9119/9131] Built Bench.hard.Neukirch_ANT_VII_6_Ex4 (12s)
+warning: Bench/hard/Neukirch_ANT_VII_6_Ex4.lean:146:8: declaration uses `sorry`
+⚠ [9120/9131] Built Bench.hard.AlgNTex_6_5_24 (5.4s)
+warning: Bench/hard/AlgNTex_6_5_24.lean:23:0: declaration uses `sorry`
+warning: Bench/hard/AlgNTex_6_5_24.lean:31:8: declaration uses `sorry`
+⚠ [9121/9131] Built Bench.hard.BrinonConrad_Exer_8_4_3 (15s)
+warning: Bench/hard/BrinonConrad_Exer_8_4_3.lean:186:8: declaration uses `sorry`
+warning: Bench/hard/BrinonConrad_Exer_8_4_3.lean:265:8: declaration uses `sorry`
+warning: Bench/hard/BrinonConrad_Exer_8_4_3.lean:289:8: declaration uses `sorry`
+warning: Bench/hard/BrinonConrad_Exer_8_4_3.lean:329:8: declaration uses `sorry`
+⚠ [9122/9131] Built Bench.easy.AlgNTex_6_3_2 (6.1s)
+warning: Bench/easy/AlgNTex_6_3_2.lean:23:0: declaration uses `sorry`
+warning: Bench/easy/AlgNTex_6_3_2.lean:33:8: declaration uses `sorry`
+⚠ [9123/9131] Built Bench.medium.GTM106Arith_Ch7_P203 (6.0s)
+warning: Bench/medium/GTM106Arith_Ch7_P203.lean:30:8: declaration uses `sorry`
+warning: Bench/medium/GTM106Arith_Ch7_P203.lean:37:8: declaration uses `sorry`
+warning: Bench/medium/GTM106Arith_Ch7_P203.lean:47:8: declaration uses `sorry`
+warning: Bench/medium/GTM106Arith_Ch7_P203.lean:56:8: declaration uses `sorry`
+⚠ [9124/9131] Built Bench.medium.Neukirch_ANT_IV_5_Ex1 (6.3s)
+warning: Bench/medium/Neukirch_ANT_IV_5_Ex1.lean:44:8: declaration uses `sorry`
+⚠ [9125/9131] Built Bench.medium.Neukirch_ANT_IV_5_Ex3 (6.4s)
+warning: Bench/medium/Neukirch_ANT_IV_5_Ex3.lean:66:8: declaration uses `sorry`
+warning: Bench/medium/Neukirch_ANT_IV_5_Ex3.lean:75:8: declaration uses `sorry`
+warning: Bench/medium/Neukirch_ANT_IV_5_Ex3.lean:86:8: declaration uses `sorry`
+⚠ [9126/9131] Built Bench.medium.BrinonConrad_Thm_3_1_8 (18s)
+warning: Bench/medium/BrinonConrad_Thm_3_1_8.lean:129:8: declaration uses `sorry`
+⚠ [9127/9131] Built Bench.easy.Neukirch_ANT_IV_3_Ex4 (8.7s)
+warning: Bench/easy/Neukirch_ANT_IV_3_Ex4.lean:130:8: declaration uses `sorry`
+⚠ [9128/9131] Built Bench.medium.BrinonConrad_Prop_6_3_3 (26s)
+warning: Bench/medium/BrinonConrad_Prop_6_3_3.lean:304:8: declaration uses `sorry`
+warning: Bench/medium/BrinonConrad_Prop_6_3_3.lean:368:8: declaration uses `sorry`
+warning: Bench/medium/BrinonConrad_Prop_6_3_3.lean:430:8: declaration uses `sorry`
+⚠ [9129/9131] Built Bench.easy.BrinonConrad_Lem_2_3_1 (17s)
+warning: Bench/easy/BrinonConrad_Lem_2_3_1.lean:120:8: declaration uses `sorry`
+✔ [9130/9131] Built Bench (4.6s)
+Build completed successfully (9131 jobs).
+release: 474 problems, 707 targets; hashes match
+sha256:75f889fa163180bda9e0442e762d43a1e43cf052ab0524c3eb27712d80e4e27d
+release: 474 problems, 707 targets; hashes match
+{"score": {"passed": 1, "problem_all_targets_pass_at_1": 0.002109704641350211, "problems": 474, "submitted": 1}, "verdict": {"budget": {"cpus": 2, "heartbeats": 2000000, "memory_mb": 4096, "wall_seconds": 300}, "elapsed_seconds": 7.977, "image": "sha256:75f889fa163180bda9e0442e762d43a1e43cf052ab0524c3eb27712d80e4e27d", "log": ".workspace/evaluation/leanntbench-5bd7b12f9bb34abe95858d2e81fa6349/compiler.log", "passed": true, "problem_id": "NT-0071", "release_sha256": "028370b66137d55b51764cba191118516b34ca079f585550d36a5e098a151c86", "returncode": 0, "schema_version": 1, "status": "passed", "targets": ["statement"]}}
+Build container retained for diagnostics: ntbench-proved-028370b66137

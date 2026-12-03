@@ -1,0 +1,10 @@
+{
+  "frozen_statement_commit": "28817a5c4a8261598e22a006de8d8bfd3ded6b23",
+  "verified_problems": 474,
+  "matched_targets": 707,
+  "inherited_references": 472,
+  "supplemental_references": [
+    "NT-0116",
+    "NT-0195"
+  ]
+}

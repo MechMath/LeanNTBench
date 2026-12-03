@@ -1,0 +1,173 @@
+/- @problem
+id:          NT-0294
+book:        Neukirch_IV
+source:      Neukirch, Algebraic Number Theory, Ch. IV, 3.Ex2
+difficulty:  medium
+origin:      NTbenchmark@21f1a31:medium/Neukirch_ANT_IV_3_Ex2.lean
+status:      in-review
+targets:     statement
+interface:   none
+issue:       https://github.com/EonMath/LeanNTBench/issues/304
+upstream:
+reviewed_by:
+defects:
+-/
+import Mathlib
+
+namespace Neukirch_ANT_IV_3_Ex2
+
+
+
+namespace Sec3
+
+namespace IV_3_ex2
+
+variable (p n : ℕ) [Fact p.Prime]
+
+/-- The ring homomorphism `W_n(R) →+* W_n(S)` induced coordinatewise by a ring
+homomorphism `f : R →+* S`.  Mathlib provides `WittVector.map` but no truncated
+version, so we descend `(WittVector.truncate n).comp (WittVector.map f)` along the
+surjective truncation `WittVector.truncate n`, exactly as Mathlib constructs
+`TruncatedWittVector.truncate`.  By construction it satisfies
+`(wittMap p n f).comp (WittVector.truncate n) = (WittVector.truncate n).comp (WittVector.map f)`,
+i.e. it is the map induced by functoriality of Witt vectors. -/
+noncomputable def wittMap {R S : Type*} [CommRing R] [CommRing S] (f : R →+* S) :
+    TruncatedWittVector p n R →+* TruncatedWittVector p n S :=
+  RingHom.liftOfRightInverse (WittVector.truncate n) TruncatedWittVector.out
+    TruncatedWittVector.truncateFun_out
+    ⟨(WittVector.truncate n).comp (WittVector.map f), by
+      intro x hx
+      rw [WittVector.mem_ker_truncate] at hx
+      rw [RingHom.mem_ker, RingHom.comp_apply, ← RingHom.mem_ker,
+        WittVector.mem_ker_truncate]
+      intro i hi
+      rw [WittVector.map_coeff, hx i hi, map_zero]⟩
+
+private theorem wittMap_truncate {R S : Type*} [CommRing R] [CommRing S]
+    (f : R →+* S) (x : WittVector p R) :
+    wittMap p n f (WittVector.truncate n x) =
+      WittVector.truncate n (WittVector.map f x) :=
+  RingHom.liftOfRightInverse_comp_apply _ _ _ _ _
+
+private theorem wittMap_coeff {R S : Type*} [CommRing R] [CommRing S]
+    (f : R →+* S) (x : TruncatedWittVector p n R) (i : Fin n) :
+    (wittMap p n f x).coeff i = f (x.coeff i) := by
+  rw [← TruncatedWittVector.truncateFun_out x]
+  change (wittMap p n f (WittVector.truncate n x.out)).coeff i = _
+  rw [wittMap_truncate]
+  simp [WittVector.truncate, WittVector.coeff_truncateFun]
+
+private theorem trace_kernel_augmentation {G R : Type*} [Group G] [Fintype G]
+    [CommRing R] (ρ : G → R →+* R)
+    (h_one : ∀ x, ρ 1 x = x)
+    (h_mul : ∀ g h x, ρ (g * h) x = ρ g (ρ h x))
+    (b : R) (hb : IsUnit (∑ g, ρ g b)) (a : R) :
+    (∑ g, ρ g a) = 0 ↔
+      a ∈ AddSubgroup.closure {x | ∃ g c, x = ρ g c - c} := by
+  classical
+  let T : R →+ R := ∑ g, (ρ g).toAddMonoidHom
+  have hT (x : R) : T x = ∑ g, ρ g x := by simp [T]
+  have hleft (g : G) (x : R) : ρ g (T x) = T x := by
+    simp only [hT, map_sum, ← h_mul]
+    exact Equiv.sum_comp (Equiv.mulLeft g) (fun h => ρ h x)
+  have hright (g : G) (x : R) : T (ρ g x) = T x := by
+    simp only [hT, ← h_mul]
+    exact Equiv.sum_comp (Equiv.mulRight g) (fun h => ρ h x)
+  obtain ⟨u, hu⟩ := hb
+  have huT : (u : R) = T b := hu.trans (hT b).symm
+  have hu_fixed (g : G) : Units.map (ρ g).toMonoidHom u = u := by
+    apply Units.ext
+    change ρ g (u : R) = (u : R)
+    rw [huT, hleft]
+  have huinv (g : G) : ρ g (↑u⁻¹ : R) = (↑u⁻¹ : R) := by
+    have he := congrArg (fun v : Rˣ => (↑v⁻¹ : R)) (hu_fixed g)
+    simpa using he
+  let c : R := b * (↑u⁻¹ : R)
+  have hc : T c = 1 := by
+    simp only [hT, c, map_mul, huinv, ← Finset.sum_mul]
+    rw [← hT, ← huT, Units.mul_inv]
+  constructor
+  · intro ha
+    have hTa : T a = 0 := (hT a).trans ha
+    have hs : (∑ g : G, (ρ g (c * ρ g⁻¹ a) - c * ρ g⁻¹ a)) = a := by
+      simp only [map_mul, ← h_mul, mul_inv_cancel, h_one, Finset.sum_sub_distrib,
+        ← Finset.sum_mul, ← Finset.mul_sum]
+      rw [← hT, hc, one_mul]
+      have hi : (∑ g : G, ρ g⁻¹ a) = T a :=
+        Equiv.sum_comp (Equiv.inv G) (fun g => ρ g a) |>.trans (hT a).symm
+      rw [hi, hTa, mul_zero, sub_zero]
+    rw [← hs]
+    apply AddSubgroup.sum_mem
+    intro g _
+    exact AddSubgroup.subset_closure ⟨g, c * ρ g⁻¹ a, rfl⟩
+  · intro ha
+    have hle : AddSubgroup.closure {x | ∃ g c, x = ρ g c - c} ≤ T.ker := by
+      apply (AddSubgroup.closure_le T.ker).mpr
+      rintro x ⟨g, c, rfl⟩
+      change T (ρ g c - c) = 0
+      rw [map_sub, hright, sub_self]
+    exact (hT a).symm.trans (hle ha)
+
+/-- **Neukirch IV.§3, Exercise 2** (p. 283).
+"Let `k` be a field of characteristic `p` and `k̄` its separable closure.  For fixed
+`n ≥ 1`, consider in the ring of Witt vectors `W(k̄)` the additive group `W_n(k̄)` of
+truncated Witt vectors `a = (a₀, a₁, …, a_{n-1})`.  Show that axiom (3.1) holds for
+the `G(k̄|k)`-module `A = W_n(k̄)`."
+
+Axiom (3.1) (p. 278): "One has `H^{-1}(G(L|K), A_L) = 1` for all finite cyclic
+extensions `L|K`", where (p. 277) `H^{-1}(G(L|K), A_L) = N_{L|K}A_L / I_{G(L|K)}A_L`
+is the norm-one group `{a ∈ A_L | N_{L|K}(a) = 1}` modulo the subgroup generated by
+all elements `a^{σ-1}` (`a ∈ A_L`, `σ ∈ G(L|K)`).
+
+Encoding.  The fields `K ⊆ L` of the abstract setting are the fixed fields of the
+closed subgroups of `G(k̄|k)`, i.e. exactly the (separable) extensions of `k` inside
+`k̄`; since `A_L = W_n(k̄)^{G_L} = W_n(L)` canonically (the Galois action on Witt
+vectors is coordinatewise), axiom (3.1) for `A = W_n(k̄)` says precisely: for every
+finite *cyclic* extension `L|K` of fields over `k` (hence of characteristic `p`),
+writing the `G(L|K)`-module `W_n(L)` additively, the trace-zero subgroup
+`{a | Σ_σ σa = 0}` coincides with the subgroup generated by all differences
+`σb - b`.  The ambient `k̄` is dropped as it plays no role in this equation; the
+Galois action is `wittMap` applied to `σ : L →+* L`.  The inclusion `⊇` is trivial;
+the content is `⊆`, i.e. `H^{-1} = 1`. -/
+theorem statement
+    (k K L : Type*) [Field k] [Field K] [Field L] [CharP k p]
+    [Algebra k K] [Algebra K L] [Algebra k L] [IsScalarTower k K L]
+    [FiniteDimensional K L] [IsGalois K L] [IsCyclic (L ≃ₐ[K] L)]
+    (hn : 1 ≤ n) (a : TruncatedWittVector p n L) :
+    (∑ σ : L ≃ₐ[K] L, wittMap p n (σ : L →+* L) a) = 0 ↔
+      a ∈ AddSubgroup.closure
+        {x | ∃ (σ : L ≃ₐ[K] L) (b : TruncatedWittVector p n L),
+          x = wittMap p n (σ : L →+* L) b - b} := by
+  classical
+  letI : CharP L p := charP_of_injective_algebraMap' k p
+  obtain ⟨x, hx⟩ := Algebra.trace_surjective K L (1 : K)
+  let b : WittVector p L := WittVector.teichmuller p x
+  let B : WittVector p L := ∑ σ : L ≃ₐ[K] L, WittVector.map (σ : L →+* L) b
+  have hB : B.coeff 0 = 1 := by
+    change WittVector.constantCoeff B = 1
+    simp only [B, map_sum]
+    change (∑ σ : L ≃ₐ[K] L, σ (b.coeff 0)) = 1
+    simp only [b, WittVector.teichmuller_coeff_zero]
+    rw [← trace_eq_sum_automorphisms, hx, map_one]
+  have hunit : IsUnit B := WittVector.isUnit_of_coeff_zero_ne_zero B (by rw [hB]; exact one_ne_zero)
+  let ρ : (L ≃ₐ[K] L) → TruncatedWittVector p n L →+* TruncatedWittVector p n L :=
+    fun σ => wittMap p n (σ : L →+* L)
+  have h1 (c : TruncatedWittVector p n L) : ρ 1 c = c := by
+    ext i
+    simp only [ρ, wittMap_coeff]
+    rfl
+  have hm (σ τ : L ≃ₐ[K] L) (c : TruncatedWittVector p n L) :
+      ρ (σ * τ) c = ρ σ (ρ τ c) := by
+    ext i
+    simp only [ρ, wittMap_coeff]
+    rfl
+  have ht : IsUnit (∑ σ : L ≃ₐ[K] L, ρ σ (WittVector.truncate n b)) := by
+    have h := hunit.map (WittVector.truncate n)
+    simpa only [B, map_sum, ρ, wittMap_truncate] using h
+  exact trace_kernel_augmentation ρ h1 hm (WittVector.truncate n b) ht a
+
+end IV_3_ex2
+
+end Sec3
+
+end Neukirch_ANT_IV_3_Ex2

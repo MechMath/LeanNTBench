@@ -1,0 +1,42 @@
+{
+  "id": "NT0423",
+  "source": ".workspace/remaining-20261027/scratch/integrator/remaining/FinalSolution-v2.lean",
+  "source_sha256": "973af4fdfa566aafcc6b1c7495f4a92a53b82ca9e099045668389e23c697720f",
+  "solution": "solutions/SilvermanTate_Extra2.lean",
+  "solution_sha256": "973af4fdfa566aafcc6b1c7495f4a92a53b82ca9e099045668389e23c697720f",
+  "fresh_object": ".workspace/remaining-20261027/scratch/integrator/remaining/FinalSolution-v2.olean",
+  "fresh_object_sha256": "fd7d9a866558f2ed80223374092eecf59551bc6a328e14b19c3387bc01f2e597",
+  "driver": ".workspace/remaining-20261027/scratch/integrator/remaining/FreshObjectAudit.lean",
+  "blind_readback": "READBACK-CLEAN",
+  "premerge_full_compile_log": ".workspace/remaining-20261027/scratch/integrator/remaining/FinalSolution-v2-compile-attempt2.log",
+  "scan_log": ".workspace/remaining-20261027/scratch/integrator/remaining/FinalSolution-v2-scan.log",
+  "bench_statement_sha256": "b30cd20f0599b7ebf52b957e383a7e798888a7f4b1750d18a91e544bf3a8c233",
+  "proof_count": 469,
+  "remaining_count": 5,
+  "bench_counts": {
+    "easy": 122,
+    "medium": 197,
+    "hard": 150,
+    "hard_unproved": 5
+  },
+  "staged_digest": "443c0c9af6c80dc02fedb3d57023fb1dd74f9fde2dd77aea2b9b535aec4e1c9b",
+  "changed_paths": [
+    "solutions/SilvermanTate_Extra2.lean",
+    "Bench/hard_unproved/SilvermanTate_Extra2.lean",
+    "Bench/hard/SilvermanTate_Extra2.lean",
+    "Bench.lean",
+    "README.md",
+    "solutions/progress.csv",
+    ".workspace/current-continuation.md"
+  ],
+  "bench_build_exit_code": 0,
+  "bench_build_log": ".workspace/remaining-20261027/scratch/integrator/remaining/Bench-NT0423-build.log",
+  "driver_check_log": ".workspace/remaining-20261027/scratch/integrator/remaining/FreshObjectAudit-check.log",
+  "driver_axioms_log": ".workspace/remaining-20261027/scratch/integrator/remaining/FreshObjectAudit-axioms.log",
+  "source_scan_log": ".workspace/remaining-20261027/scratch/integrator/remaining/FinalSolution-v2-scan.log",
+  "build_copy_path": ".lake/build/lib/lean/FinalSolution-v2.olean",
+  "build_copy_sha256": "fd7d9a866558f2ed80223374092eecf59551bc6a328e14b19c3387bc01f2e597",
+  "staged_digest_after": "443c0c9af6c80dc02fedb3d57023fb1dd74f9fde2dd77aea2b9b535aec4e1c9b",
+  "index_consistent": true,
+  "csv_only_target_status_changed": true
+}

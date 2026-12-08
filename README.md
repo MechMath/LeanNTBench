@@ -4,7 +4,9 @@
 
 LeanNTBench contains 474 problems drawn from 12 number theory textbooks and monographs, paired with English proofs and verified Lean 4 solutions. The problems contain 707 formal proof obligations.
 
-**[Browse the problems by book or ID](informal-proofs/README.md)** · **[Download the answer-free benchmark](https://github.com/MechMath/LeanNTBench/releases/tag/paper-v1.0)**
+**[Browse the problems by book or ID](informal-proofs/README.md)** · **[Download the benchmark](https://github.com/MechMath/LeanNTBench/releases/download/paper-v1.0/leanntbench-annotated-statements.tar.gz)**
+
+For new experiments, the download provides answer-free Lean statements with natural-language descriptions.
 
 | Directory | Contents |
 |---|---|

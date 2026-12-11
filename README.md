@@ -31,3 +31,7 @@ python3 reproduction/paper-1202/check.py
 ```
 
 To package the answer-free evaluation inputs with the accompanying license and check the extracted export, follow the [evaluation guide](evaluation/README.md). See [input versions](reproduction/inputs/README.md) for the frozen and annotated source identities. Source files retain their original attribution and review identifiers. Some bibliographic links in the English proofs refer to source collections with restricted access.
+
+## License
+
+LeanNTBench contributors license their original code, formalizations, and written materials under the [Apache License 2.0](LICENSE). Third-party materials retain their respective licenses and attribution notices.

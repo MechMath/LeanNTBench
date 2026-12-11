@@ -26,3 +26,7 @@ All four systems solved 256 problems. Another 36 remained unsolved by all four. 
 - [Problem metadata](metadata/problems.jsonl). The independent review of source fidelity records 43 accepted headers and 431 in review. Some bibliographic links in the English proofs refer to source collections with restricted access.
 
 </details>
+
+## License
+
+LeanNTBench contributors license their original code, formalizations, and written materials under the [Apache License 2.0](LICENSE). Third-party materials retain their respective licenses and attribution notices.

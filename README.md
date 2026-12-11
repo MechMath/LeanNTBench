@@ -18,3 +18,7 @@ For new experiments, the download provides answer-free Lean statements with natu
 For an example, NT-0001 asks for two identities involving sums of integer parts. Read the [statement](Bench/easy/Apostol_Ch3_Ex25.lean), [English proof](informal-proofs/proofs/NT-0001.md), or [Lean proof](solutions/Apostol_Ch3_Ex25.lean).
 
 To build the Lean project or reproduce the tables, check out the [complete paper release](https://github.com/MechMath/LeanNTBench/tree/paper-v1.0) with `git switch --detach paper-v1.0` and follow the [reproduction instructions](https://github.com/MechMath/LeanNTBench/blob/paper-v1.0/reproduction/paper-1202/README.md).
+
+## License
+
+LeanNTBench contributors license their original code, formalizations, and written materials under the [Apache License 2.0](LICENSE). Third-party materials retain their respective licenses and attribution notices.
